@@ -1,0 +1,30 @@
+% Shared visual legend for all conceptual diagrams.
+%   blue   = source domain      orange = target domain
+%   green  = shared / bridge    purple = objective / loss      grey = neutral
+\definecolor{srcC}{HTML}{0072B2}
+\definecolor{tgtC}{HTML}{D55E00}
+\definecolor{shrC}{HTML}{009E73}
+\definecolor{objC}{HTML}{7B4EA3}
+\definecolor{neuC}{HTML}{666666}
+% scale a diagram down to the text width only if it is wider than the text
+\newcommand{\fitfig}[1]{\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{#1}}
+\tikzset{
+  every picture/.style={font=\scriptsize, >={Latex[length=1.6mm]}},
+  blk/.style={draw, rounded corners=1.5pt, align=center, inner sep=3pt, minimum height=5.5mm, line width=0.5pt},
+  src/.style={blk, draw=srcC, fill=srcC!10},
+  tgt/.style={blk, draw=tgtC, fill=tgtC!10},
+  shr/.style={blk, draw=shrC, fill=shrC!12},
+  obj/.style={blk, draw=objC, fill=objC!10, dashed},
+  neu/.style={blk, draw=neuC, fill=neuC!6},
+  ttl/.style={font=\scriptsize\bfseries, align=center},
+  note/.style={font=\tiny, align=center, text=neuC},
+  arr/.style={->, line width=0.5pt, draw=neuC},
+  sarr/.style={->, line width=0.5pt, draw=srcC},
+  tarr/.style={->, line width=0.5pt, draw=tgtC},
+  garr/.style={->, line width=0.6pt, draw=shrC},
+  darr/.style={->, line width=0.5pt, draw=objC, dashed},
+  usr/.style={circle, draw=neuC, fill=white, inner sep=0pt, minimum size=3.2mm, line width=0.4pt},
+  itmS/.style={rectangle, draw=srcC, fill=srcC!25, inner sep=0pt, minimum size=2.8mm, line width=0.4pt},
+  itmT/.style={rectangle, draw=tgtC, fill=tgtC!25, inner sep=0pt, minimum size=2.8mm, line width=0.4pt},
+  frame/.style={draw=neuC!60, rounded corners=3pt, dashed, inner sep=4pt, line width=0.4pt},
+}

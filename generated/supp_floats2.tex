@@ -1,0 +1,53 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Metrics, protocol elements and transfer practices described in the audited full texts ($n=\nAudited$). The last three columns give the share within publication periods ($n=\nAudEraOne$, \nAudEraTwo{} and \nAudEraThree{} audited papers); the first period is too small for firm conclusions.}\label{tab:evalpractice}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & Papers & \% & \multicolumn{3}{c}{\% within period} \\
+\cmidrule(l){4-6}
+ & & & 2007--19 & 2020--22 & 2023--26 \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Metrics}} \\
+\tabinput{generated/tab_audit_metrics}
+\midrule
+\multicolumn{6}{@{}l}{\emph{Protocol elements}} \\
+\tabinput{generated/tab_audit_protocol}
+\midrule
+\multicolumn{6}{@{}l}{\emph{Practices specific to transfer (experimental part)}} \\
+\tabinput{generated/tab_audit_transfer}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Deployed cross-domain and multi-scenario systems among the reviewed studies and the online effect reported by their authors in the abstract (``n.s.''\ = deployment or online test reported, but no number in the abstract). Baselines and metrics differ between rows.}\label{tab:industry}
+\begin{tabularx}{\textwidth}{@{}L{2.55cm}L{3.5cm}L{4.1cm}Y@{}}
+\toprule
+System & Platform and task & Transfer design & Reported online effect \\
+\midrule
+\multicolumn{4}{@{}l}{\textbf{Multi-scenario and multi-domain models}} \\
+STAR~\cite{star} & Alibaba display advertising; multi-domain CTR & Shared centre weights $\odot$ domain weights & In production since 2020; average $+8.0\%$ CTR, $+6.0\%$ revenue per mille \\
+ADIN~\cite{adin} & Alibaba display advertising; multi-scenario retrieval & Shared and domain-specific networks, domain normalisation & $+1.8\%$ advertising revenue \\
+SASS~\cite{sassnet} & Taobao short video; multi-scenario recommendation & Scenario-adaptive gates, self-supervised pre-training & More than $8.0\%$ gain in average watching time per user \\
+PEPNet~\cite{pepnet} & Kuaishou; multi-domain, multi-task ranking & Personalised gates on embeddings and hidden units & Gains above $1\%$ on several task metrics across domains; serves over 300 million users daily \\
+AFT~\cite{aft} & WeChat Top Stories; multi-domain recommendation & Adversarial feature translation between domains & n.s. \\
+M2M~\cite{m2m} & Alibaba; multi-scenario, multi-task advertiser modelling & Meta units generate scenario-specific layers & n.s. \\
+AdaSparse~\cite{adasparse} & Advertising platform; multi-domain CTR & Domain-aware neuron pruning & n.s. \\
+HierRec~\cite{hierrec} & Advertising platform; multi-scenario CTR & Explicit and implicit scenario modules & n.s. \\
+MLoRA~\cite{mlora} & Alibaba.com; multi-domain CTR & One low-rank adapter per domain & n.s. \\
+\addlinespace[2pt]
+\multicolumn{4}{@{}l}{\textbf{Transfer between products or content types of one company}} \\
+CCTL~\cite{ctl_kdd} & Meituan; cross-domain CTR & Sample-level transfer weights & $+4.37\%$ CTR, $+5.43\%$ gross merchandise volume \\
+DDCDR~\cite{ddcdr} & Ant Group; two recommendation scenarios & Disentangled distillation from a cross-domain teacher & $+0.33\%$ and $+0.45\%$ unique-visitor CTR \\
+SyNCRec~\cite{syncrec} & Personal-assistant application; sequential, ten service domains & Loss weights from the measured negative transfer, mutual-information term & $+21.4\%$ CTR \\
+MiNet~\cite{minet} & UC Toutiao; news $\rightarrow$ advertisement CTR & Long- and short-term interests with two attention levels & n.s.; serves the main advertisement traffic \\
+HCDIR~\cite{insurance_hin} & PingAn Jinguanjia; insurance for cold-start users & Heterogeneous graph, mapping of overlapping users & n.s. \\
+DASL~\cite{dasl} & Alibaba-Youku; cross-domain CTR & Dual embedding and dual attention & n.s. \\
+CCDR~\cite{ccdr} & WeChat Top Stories; cross-domain matching & Intra- and inter-domain contrastive learning & n.s. \\
+M2GNN~\cite{m2gnn} & Dianping; tag-based cross-domain recommendation & Graph with one metapath per domain & n.s. \\
+AMID~\cite{amid} & Alipay; sequential, overlapping and non-overlapping users & Interest groups, doubly robust estimator & n.s. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+

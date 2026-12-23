@@ -1,0 +1,61 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Inclusion and exclusion criteria and the stage at which each is applied.}\label{tab:criteria}
+\begin{tabularx}{\textwidth}{@{}lYl@{}}
+\toprule
+ & Criterion & Stage \\
+\midrule
+I1 & Primary study that proposes, analyses or evaluates a method, data set or system for recommendation across domains, scenarios, platforms or markets & Screening \\
+I2 & Published or posted between 2008 and 2026 & Screening \\
+I3 & Written in English & Screening \\
+\midrule
+E1 & Not a research paper (front matter, editorial, proceedings volume, correction, retraction) & Screening \\
+E2 & Not about cross-domain recommendation: a domain term or a recommendation term is missing from title and abstract, or the abstract shows another task & Screening \\
+E3 & Secondary study (survey, review, tutorial); set aside for the comparison with related surveys & Screening \\
+E4 & Preprint without a peer-reviewed version and with fewer than 10 citations & Eligibility \\
+E5 & Peer-reviewed study published in 2023 or earlier with fewer than 5 citations & Eligibility \\
+E6 & Insufficient metadata to identify the study & Eligibility \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Problem settings: overlap scenario (rows) against task setting (columns), with representative studies. Empty cells are settings for which we found no representative study among the reviewed ones; they are not claims of absence in the literature.}\label{tab:scenarios}
+\begin{tabularx}{\textwidth}{@{}L{1.9cm}YYYY@{}}
+\toprule
+Overlap & Single-target / cold-start & Dual- and multi-target & Sequential & Multi-scenario / market \\
+\midrule
+Full user overlap & EMCDR~[45], CoNet~[46], PTUPCDR~[53], CDRIB~[54] & DTCDR~[47], BiTGCF~[49], DisenCDR~[61], CAT-ART~[50] & $\pi$-Net~[55], C$^2$DSR~[56], Tri-CDR~[162] & PEPNet~[29], MiNet~[187] \\
+\addlinespace
+Partial user overlap & SSCDR~[33], UDMCF~[89] & DML~[100], VDEA~[35], ALCDR~[116] & AMID~[170] & STAR~[28] \\
+\addlinespace
+Item overlap & DCDCSR~[37] & UniCDR~[51] & -- & FOREC~[30] \\
+\addlinespace
+No overlap & RecSys-DAN~[42], SER~[132], GWCDR~[43] & RMGM~[38], JPEDET~[90] & MAN~[34], UniSRec~[41], MCRPL~[198], LLMCDSR~[203] & FFMSR~[230], PFCR~[229] \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Cross-domain recommendation and neighbouring paradigms.}\label{tab:paradigms}
+\begin{tabularx}{\textwidth}{@{}L{2.9cm}YY@{}}
+\toprule
+Paradigm & What it shares with CDR & Where it differs \\
+\midrule
+Transfer learning, domain adaptation~[31] & Source-to-target transfer; alignment of feature distributions & Assumes a shared label space and i.i.d.\ samples. In CDR the ``labels'' are items, which usually differ across domains, and samples are tied together by users \\
+\addlinespace
+Multi-task learning~[99, 106, 107] & Shared-bottom and expert architectures; gradient conflict & Tasks share one input distribution and differ in the label (click, purchase). Domains differ in the input distribution and often in the item space \\
+\addlinespace
+Multi-behaviour recommendation & Auxiliary feedback helps a sparse target signal & Same users and same items; only the feedback type differs~[73] \\
+\addlinespace
+Multi-modal and content-based recommendation~[193] & Content as an identifier-free representation & One domain; content is a feature, not a bridge between interaction spaces \\
+\addlinespace
+Federated recommendation & Several parties train jointly without pooling raw data & Parties usually hold parts of one domain; in CDR each party holds a different domain \\
+\addlinespace
+Pre-trained and foundation recommenders~[57, 58, 192, 205] & Knowledge learned once is reused elsewhere & The source is a large corpus, not a specific domain; the transfer is one-to-many and often zero-shot \\
+\bottomrule
+\end{tabularx}
+\end{table}
+

@@ -1,0 +1,50 @@
+{
+ "identified_total": 12588,
+ "identified_per_source": {
+  "arxiv": 878,
+  "crossref": 4347,
+  "openalex": 3956,
+  "s2": 3407
+ },
+ "duplicates_removed": 9882,
+ "screened": 2706,
+ "screen_excluded": {
+  "S4 not about cross-domain recommendation": 1023,
+  "S5 secondary study (kept for survey comparison)": 29,
+  "S3 not a research paper": 181,
+  "S2 not English": 36
+ },
+ "screen_excluded_total": 1269,
+ "assessed_for_eligibility": 1437,
+ "eligibility_excluded": {
+  "Q1 preprint with fewer than 10 citations": 105,
+  "Q2 published <= 2023 with fewer than 5 citations": 168
+ },
+ "eligibility_excluded_total": 273,
+ "included_from_databases": 1164,
+ "secondary_studies": 29,
+ "included_per_year": {
+  "2008": 2,
+  "2009": 2,
+  "2010": 1,
+  "2011": 8,
+  "2012": 13,
+  "2013": 20,
+  "2014": 13,
+  "2015": 20,
+  "2016": 23,
+  "2017": 34,
+  "2018": 33,
+  "2019": 43,
+  "2020": 51,
+  "2021": 65,
+  "2022": 66,
+  "2023": 114,
+  "2024": 191,
+  "2025": 236,
+  "2026": 229
+ },
+ "included_peer_reviewed": 1153,
+ "included_with_abstract": 876,
+ "included_with_arxiv": 224
+}

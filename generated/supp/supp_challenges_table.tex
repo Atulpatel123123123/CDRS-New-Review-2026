@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Summary of the open challenges: evidence in this review and starting points for research.}\label{tab:challenges}
+\begin{tabularx}{\textwidth}{@{}L{2.9cm}YY@{}}
+\toprule
+Challenge & Evidence in this review & Research question and starting points \\
+\midrule
+C1 Predicting transferability & Negative transfer named in \pctConNegTransfer{} of studies; controls act mostly during training & Can $\Delta_{\tgt}$ be predicted from data statistics before training?~[63, 149] \\
+C2 Realistic overlap & Partial overlap stated in \pctScnPartialOverlap; some benchmarks filter to full overlap & How does each mechanism degrade as $\rho_u\to0$, with uncertain links?~[116, 170] \\
+C3 Verifiable selectivity & Shared/specific split enforced by regularisers, seldom tested & Under which assumptions is the shared part identifiable?~[137] \\
+C4 Language and foundation models & Possible contamination; semantic bias; small candidate sets & What is transferred beyond text similarity, at what cost?~[204, 211] \\
+C5 Evaluation & Amazon in \pctAudAmazon{} of audited papers; beyond-accuracy in \pctAudBeyond & Which reported gains survive a controlled benchmark?~[189] \\
+C6 Trust & Privacy argued from design; group disparities transferred & How to bound leakage and worst-group loss jointly?~[226, 235] \\
+C7 Dynamics & Fixed domain sets; adapters without forgetting analysis & How to add and retire domains continually?~[52, 186] \\
+C8 Theory & No shared label space; empirical justification only & Bounds on transfer gain in overlap and relatedness \\
+C9 Scale and efficiency & Deployments use low-cost modulation; costly generative bridges & Accuracy--cost frontiers; hub representations for many domains~[28, 29] \\
+C10 Explanation and consent & Explainability in \pctConExplain{} of studies; no user studies found & What do users accept and understand about cross-service use? \\
+\bottomrule
+\end{tabularx}
+\end{table}

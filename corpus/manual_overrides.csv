@@ -1,0 +1,8 @@
+rid_title_regex,decision,note
+"^Cross-Domain Recommendation: Challenges, Progress, and Prospects$",secondary,IJCAI 2021 survey-track paper whose title has no survey keyword
+"^RACRec: Review Aware",pass,review-text method wrongly matched by the secondary-study rule
+"^RPITN: Review Based",pass,review-text method wrongly matched by the secondary-study rule
+"^Integrasi Aspect-Based Sentiment",exclude,non-English record missed by the language rule
+"^PEPNet: Parameter and Embedding Personalized Network",pass,multi-domain multi-task model whose title and abstract use none of the rule keywords often enough
+"^Learning Vector-Quantized Item Representation for Transferable Sequential Recommenders",pass,cross-domain transferable recommender missed by the topical rule
+"^Zero-Shot Recommender Systems$",pass,cross-domain zero-shot recommender missed by the topical rule

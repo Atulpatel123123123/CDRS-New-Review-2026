@@ -1,0 +1,215 @@
+table	key	name	setting	what	how
+# setting codes: ST single-target, DT dual-target, MT multi-target/multi-domain, CS cold-start users, Seq sequential;
+# overlap: U user overlap, I item overlap, P partial overlap suffices, N no overlap needed, X side information as bridge
+classical	cmf	CMF	MT; U or I	Latent factors of shared entities	Joint factorisation of several relation matrices with tied factors
+classical	rmgm	RMGM	MT; N	Shared cluster-level rating model	Generative mixture model fitted jointly on all rating matrices
+classical	cst	CST	ST; U and I	Latent coordinate systems of users and items	Auxiliary-domain factors regularise target tri-factorisation
+classical	tcf	TCF	ST; U and I	Latent features across heterogeneous feedback	Collective factorisation with shared features and data-specific inner matrices
+classical	tagcdcf	TagCDCF	MT; N, X	Tag-induced user and item similarities	Factorisation regularised by cross-domain tag similarity
+classical	cdtf	CDTF	MT; U	User factors across a user-item-domain tensor	Triadic (tensor) factorisation with learned domain weights
+classical	clfm	CLFM	MT; N	Shared and domain-specific cluster patterns	Co-clustering factorisation that separates common from specific patterns
+classical	cdfm	CDFM	ST; U	Source interactions as context features	Factorisation machine over a domain-augmented feature vector
+classical	selective_tl	Selective TL	ST; U	Selected consistent source knowledge	Boosting that weights sources by error and variance
+classical	active_tl	Active TL	ST; P	Entity correspondences across systems	Actively queries the most useful cross-system mappings
+classical	talmud	TALMUD	ST; N	Codebooks from several sources	Multi-source codebook transfer with learned relatedness weights
+classical	metadata_mf	Metadata MF	ST, CS; U, X	Item metadata semantics	Inter-domain item similarity injected into matrix factorisation
+classical	kernel_transfer	KerKT	ST; P	Kernel-induced entity features	Domain adaptation of latent features for partially overlapping entities
+classical	robust_tl	MINDTL	ST; N	Rating patterns from multiple sources	Approximates target patterns by combining several incomplete sources
+deep	mvdnn	MV-DNN	MT; U	Shared user view	Multi-view deep semantic model: one user tower, one item tower per domain
+deep	emcdr	EMCDR	ST, CS; U	User latent factors	Per-domain factorisation, then a mapping function fitted on overlapping users
+deep	dcdcsr	DCDCSR	ST; U or I	Sparsity-weighted benchmark factors	DNN maps target factors to benchmark factors built from both domains
+deep	sscdr	SSCDR	ST, CS; P	User embeddings in a metric space	Semi-supervised mapping that also uses non-overlapping users' neighbourhoods
+deep	rcdfm	RC-DFM	ST, CS; U, X	Review- and content-fused user factors	Stacked denoising autoencoders followed by a mapping network
+deep	catn	CATN	ST, CS; U, X	Aspect-level preferences from reviews	Aspect extraction and cross-domain aspect correlation with attention
+deep	tmcdr	TMCDR	ST, CS; U	User embeddings	Pre-trained embeddings plus a meta network optimised for the cold-start task
+deep	ptupcdr	PTUPCDR	ST, CS; U	User embeddings	Meta network generates a personalised bridge from each user's source history
+deep	cdrnp	CDRNP	ST, CS; U	Preference correlations among users	Neural process conditioned on overlapping users' observed interactions
+deep	mimnet	MIMNet	ST, CS; U	Multiple user interests	Capsule interests feed a meta network that generates multi-interest bridges
+deep	jpedet	JPEDET	DT; N	Aligned user and item embeddings	Joint preference exploration with dynamic embedding transportation
+deep	udmcf	UDMCF	DT, CS; P	User distributions	Distribution mapping for users that are new to either domain
+deep	conet	CoNet	DT; U	Hidden representations	Cross connections between two feed-forward towers with sparse transfer
+deep	dtcdr	DTCDR	DT; U	Embeddings of common users	Multi-task learning with embedding sharing and combination
+deep	ddtcdr	DDTCDR	DT; U	User preferences via a latent orthogonal map	Dual learning: the two domains transfer to each other iteratively
+deep	dml	DML	DT; P	Latent metric space	Dual metric learning with an orthogonal mapping and few overlapping users
+deep	gadtcdr	GA-DTCDR	DT; U	Graph embeddings of common users	Heterogeneous graph embedding with element-wise attention fusion
+deep	contextual_inv	Contextual invariants	ST (one-to-many); N	Context-conditioned transformation layers	Modules learned on a dense source are reused in sparse targets
+deep	ppgn	PPGN	DT; U	High-order cross-domain preferences	Propagation over a joint user-item graph of both domains
+deep	bitgcf	BiTGCF	DT; U	Layer-wise graph features	Bidirectional feature transfer between two graph collaborative filters
+deep	pcrec	PCRec	ST; U	Pre-trained graph encoder	Contrastive graph pre-training on the source, fine-tuning on the target
+deep	coast	COAST	DT; U	Aligned user interests	Unified cross-domain graph with contrastive and gradient alignment
+deep	iihgcn	II-HGCN	DT; U	High-order intra- and inter-domain relations	Hypergraph convolution within and across domains
+deep	anchor_link	ALCDR	DT; P	Inferred user anchor links	Optimal transport learns links beyond the known overlapping users
+deep	kanagawa	Deep domain adaptation	ST; N, X	Domain-invariant text features	Domain-adversarial training on item text
+deep	darec	DARec	ST/DT; U	Rating patterns	Autoencoder features with a domain classifier and gradient reversal
+deep	recsysdan	RecSys-DAN	ST; N	Latent interaction representations	Adversarial alignment for user- and item-non-overlapping settings
+deep	recguru	RecGURU	ST, Seq; P	Generalised user representation	Autoencoder with adversarial training, unified across domains
+deep	gwcdr	GWCDR	ST; N	Geometry of the embedding space	Gromov--Wasserstein alignment between domains without overlap
+deep	disencdr	DisenCDR	DT; U	Domain-shared user factors only	Variational disentanglement with mutual-information regularisers
+deep	cdrib	CDRIB	ST, CS; U	Domain-shared information	Variational information bottleneck plus a contrastive regulariser
+deep	ccdr	CCDR	ST (matching); U, X	User and item representations	Intra- and inter-domain contrastive tasks on a diversified graph
+deep	unicdr	UniCDR	ST/DT/MT; U or I	Domain-shared representations	Masking and contrastive learning in a single scenario-agnostic model
+deep	vdea	VDEA	DT; P	Domain-invariant user embeddings	Variational alignment of overlapping and non-overlapping users
+deep	cfaa	CFAA	ST; N, X	Review-based attributes	Attribution alignment of embeddings across domains
+deep	semi	SER	ST; N, X	Domain-common review features	Disentangles common and specific review information without shared users
+deep	catart	CAT-ART	MT; U	Global user representation	Contrastive autoencoder plus attention-based representation transfer
+deep	disco	DisCo	ST, CS; U	Fine-grained user intents	Multi-channel graph encoder with intent-wise contrastive learning
+deep	ddcdr	DDCDR	MT; U	Disentangled representations	Adversarially trained cross-domain teacher distils into domain students at the representation level
+deep	sup_disent	DGCDR	DT; U	Shared versus specific factors	GNN encoder-decoder with supervised disentanglement
+deep	savae	Source-aligned VAE	ST; U	Source-aligned latent variables	Target VAE regularised by a source posterior
+deep	dmcdr	DMCDR	ST, CS; U	Preference guidance signal	Preference-guided diffusion that generates target representations
+deep	cdcdr	CD-CDR	DT; n.s.	Unified item distributions	Shared conditional diffusion model over both item spaces
+deep	debias_cdr	Debiasing CDR	ST; U	Debiased causal embeddings	Inverse propensity weighting and causal embedding across domains
+deep	c2dr	C$^2$DR	DT; U	Causally disentangled preferences	Causal graph separates shared from specific preferences
+deep	causal_ident	HJID	DT; P	Identifiable shared causal subspaces	Hierarchical subspace disentanglement with identifiability guarantees
+deep	cuttransfer	CUT	ST; U	Target-relevant collaborative information	Target-similarity constraints filter the source signal
+deep	transferability	TrineCDR	MT; U	Transferable knowledge at three levels	Feature-, interaction- and domain-level transferability enhancement
+deep	ctl_kdd	CCTL	MT; U	Source samples and representations	Information-gain weighting of every source-domain sample
+deep	autotransfer	AutoTransfer	ST; U	Selected source instances	Reinforcement-learned instance transfer policy
+scenario	pinet	$\pi$-Net	DT, Seq; U (shared account)	Sequence representations	Recurrent encoders with a shared-account filter and a cross-domain transfer unit
+scenario	psjnet	PSJNet	DT, Seq; U (shared account)	Role-specific sequence representations	Split-by-join units that separate and recombine user roles
+scenario	mifn	MIFN	DT, Seq; U	Behavioural and knowledge flows	Mixed information flow with a knowledge graph across domains
+scenario	dagcn	DA-GCN	DT, Seq; U (shared account)	Graph-encoded sequence structure	Domain-aware attentive graph convolution over a cross-domain sequence graph
+scenario	c2dsr	C$^2$DSR	DT, Seq; U	Single- and cross-domain representations	Graph and attention encoders with a contrastive infomax objective
+scenario	tricdr	Tri-CDR	ST, Seq; U	Source, target and mixed sequences	Triple sequence encoders with triple contrastive objectives
+scenario	man	MAN	DT, Seq; N	Local and global sequential patterns	Mixed attention with local/global encoding and prototype attention
+scenario	ddghm	DDGHM	DT, Seq; U	Dynamic graph representations	Dual dynamic graphs with hybrid metric training
+scenario	amid	AMID	MT, Seq; P	Multi-interest information	Interest groups link non-overlapping users; doubly robust debiasing
+scenario	syncrec	SyNCRec	MT, Seq; U	Single- and cross-domain sequences	Estimated negative transfer re-weights each domain's loss
+scenario	abxi	ABXI	DT, Seq; U	Domain-invariant interests	Low-rank adapters for domain and invariant-interest adaptation
+scenario	star	STAR	MT (CTR); P	Shared centre parameters	Star topology: shared weights multiplied by domain-specific weights
+scenario	minet	MiNet	ST (CTR); U	Long- and short-term interests	Item- and interest-level attention over source and target behaviour
+scenario	dasl	DASL	DT (CTR), Seq; U	Dual embeddings	Dual embedding and dual attention learned iteratively
+scenario	pepnet	PEPNet	MT, multi-task	Personalised embeddings and parameters	Gate units scale embeddings by domain and DNN parameters by user and task
+scenario	hmoe	HMoE	MT (ranking)	Expert representations and label relations	Mixture of experts with task relationships in the label space
+scenario	m2m	M2M	MT, multi-task	Scenario knowledge (scenario attributes, advertiser profile)	Meta units generate layer weights from scenario knowledge
+scenario	adasparse	AdaSparse	MT (CTR)	Shared backbone, domain-specific sparsity	Domain-aware neuron pruning learns a sparse structure per domain
+scenario	adin	ADIN	MT	Shared and domain-specific interests	Domain interest adaptation with domain-specific normalisation and self-training
+scenario	sassnet	SASS	MT	Scenario-adaptive transferred features	Gated multi-layer transfer with self-supervised pre-training
+scenario	hamur	HAMUR	MT	Adapter parameters	Domain adapters whose weights come from a shared hyper-network
+scenario	m3oe	M3oE	MT, multi-task	Domain and task expert knowledge	Three mixture-of-experts modules with learned fusion weights
+scenario	mlora	MLoRA	MT (CTR)	Shared backbone	One low-rank adapter per domain on a shared CTR model
+scenario	edda	EDDA	MT	Disentangled embeddings	Embedding disentangling recommender with random-walk domain alignment
+scenario	xmarket	FOREC	ST (cross-market); I	Market-agnostic network and item embeddings	Three steps: pre-training on source and target markets, forking, market-specific fine-tuning
+llm	unisrec	UniSRec	MT, Seq; N	Universal sequence representations	Text encoding, whitening, mixture-of-experts adaptor, contrastive pre-training
+llm	vqrec	VQ-Rec	MT, Seq; N	Discrete item codes and a pre-trained Transformer	Text is quantised into codes whose embeddings are learned for recommendation
+llm	recformer	Recformer	MT, Seq; N	Language representations of items and users	Items as attribute sentences in a bidirectional Transformer
+llm	peterrec	PeterRec	ST; U	Pre-trained sequence model	Small model patches are grafted for each downstream task
+llm	plate	PLATE	MT	Pre-trained backbone	Domain and user prompts tuned on a frozen multi-scenario model
+llm	mcrpl	MCRPL	ST, Seq; N	Domain-agnostic and domain-dependent prompts	Pre-train, prompt and fine-tune for many-to-one transfer
+llm	autoprompt_cdsr	PLCR	DT, Seq; N	Shared prompt components	Automated prompt engineering on a pre-trained sequence model
+llm	zeroshot_kg	K-CSA	ST; N, X	Knowledge-graph semantics	Cross-semantic alignment for domain-level zero-shot recommendation
+llm	preprec	PrepRec	ST, Seq; N	Popularity dynamics	Pre-training on popularity statistics, no item text or identifiers
+llm	llmrec_agnostic	LLM-Rec	MT, Seq; U	Language-model semantics of mixed sequences	A language model encodes multi-domain behaviour as text
+llm	llm4cdsr	LLM4CDSR	DT, Seq; P	Semantic item relations and user profiles	Language-model embeddings and summarised profiles bridge domains
+llm	llmcdsr	LLMCDSR	DT, Seq; N	Generated pseudo cross-domain interactions	Language model proposes candidates from single-domain histories
+llm	gencdr	GenCDR	MT; N	Semantic identifiers	Adaptive semantic tokenisation with a generative recommender
+llm	unictr	Uni-CTR	MT (CTR)	Layer-wise semantic representations	Language-model backbone with domain-specific networks
+llm	llm4msr	LLM4MSR	MT	Scenario- and user-level knowledge	Prompted knowledge feeds hierarchical meta networks
+llm	llmrecg	LLM-RecG	ST, Seq; N	Aligned item and sequence semantics	Bias-aware alignment for zero-shot transfer
+llm	llm4cdr	LLM4CDR	ST; U	Source history in context	Context-aware prompts built from source purchases and shared features
+llm	llm_explain	Instruct-and-prompt	ST; U	Source preferences in context	Instruction tuning and prompting that also produce explanations
+llm	agentcfpp	AgentCF++	MT; U	Cross-domain agent memories	Dual-layer memory and interest groups for language-model user agents
+llm	weaverec	WeaveRec	MT, Seq; N	Merged domain-specific adapters	Cross-trained adapters combined by model merging
+llm	recgpt	RecGPT	MT, Seq; N	Tokenised item text	Foundation model pre-trained for zero-shot sequential recommendation
+trust	natr	NATR	ST; U	Item embeddings only	Only item-side parameters leave the source company
+trust	pricdr	PriCDR	ST; U	Privatised rating matrix	Random-projection publishing with differential privacy
+trust	fedct	FedCT	MT; U	User latent representations	Decentralised user-level federated transfer
+trust	fedcdr	FedCDR	ST; U	User embeddings	Federated training with ratings kept on personal devices
+trust	p2fcdr	P2FCDR	DT; U	Transformed user embeddings	Peer-to-peer federation with local differential privacy
+trust	ppgencdr	PPGenCDR	ST; U	Synthetic source distribution	Private generator plus a robust cross-domain module
+trust	dp_sparse	DPSMRec	ST; U	Privatised user mapping	Differentially private sparse optimal transport between user sets
+trust	feddcsr	FedDCSR	MT, Seq; U	Domain-shared sequence factors	Federated disentanglement; only shared factors are uploaded
+trust	fed_graph_tois	PPCDR	MT; U	Global user preferences	Federated graph learning with local differential privacy
+trust	fedgcdr	FedGCDR	ST (many sources); U	Positive knowledge only	Federated graph transfer with knowledge filtering
+trust	p2dtr	P2DTR	DT; P	Prototypes of user groups	Private set intersection and prototype-based federated learning
+trust	pfcr	PFCR	MT, Seq; N	Text-based item representations and prompts	Federated content representation with prompt tuning
+trust	ffmsr	FFMSR	MT, Seq; N	Clustered semantic encodings	Federated semantic learning without overlapping identifiers
+trust	copyattack	CopyAttack	Attack; I	Copied source user profiles	Reinforcement-learned selection of profiles to inject
+trust	fair_nonoverlap	VUG	ST; P	Virtual source users	Generates source-side users for non-overlapping target users
+trust	fair_pathology	CDFA	ST/DT; U	Fairness-aware transferred knowledge	Diagnoses disparity carried by transfer, then augments and re-balances it
+# studies added on 23 December 2026 so that every reviewed study has a row
+classical	berkovsky	Mediation	MT; U	Ratings, neighbourhoods or latent features of user models	User-modelling data are imported from other recommenders and aggregated
+classical	winoto	User study	ST; U	Preferences across item types	Survey-based correlation and prediction between product categories
+classical	cremonesi	Transitive similarity	MT; U or I	Item or user similarities across domains	Similarity graph whose missing cross-domain links are inferred from paths
+classical	facebook_cd	Facebook profiles	ST; U	Preferences stated in a social network	Neighbourhood methods on single- and cross-domain profile data
+classical	tango	CD-CCA	ST; U	Correlated components of a domain pair	Canonical correlation analysis selects and links the source domain
+classical	sparsity_overlap	Empirical study	ST; P	Effect of sparsity and overlap	Experiments that vary data sparsity and user overlap; no new method
+classical	multi_domain_kdd	Social tensor model	MT; n.s., X	Shared cluster-level tensor	Tensor factorisation with topic-based social regularisation
+classical	app_crossplatform	STAR (apps)	MT; U, X	Ratings and texts of several platforms	Joint model with common and platform-specific app features
+classical	patel_sncs	MF with transfer	ST; n.s.	Source latent factors	Comparison of SVD, biased and deep factorisation with and without transfer
+classical	cdcf_time	Drift model	ST; U (time slices)	Static group-level rating matrix	Bayesian latent factor model; group membership drifts over time
+classical	consistent_transfer	CIT	ST; n.s.	Latent user and item groups	Domain adaptation keeps the groups consistent between the domains
+classical	nooverlap_myth	Analysis of CBT	ST; N	Codebook (shown not to carry knowledge)	Re-examination of codebook transfer without overlap; no new method
+classical	mirbakhsh	Cluster-based MF	MT, CS; n.s.	Cluster-level preferences	Clustering-based factorisation extended to several domains
+classical	enrich_tags	Tag-extended MF	ST, CS; X	Effect of tags on ratings	Factorisation with tag factors learned in the source
+classical	social_transfer	HRW	ST; U, X	Transferable items	Hybrid random walk on a graph centred on the social network
+classical	collab_rec	CTL	ST; X	Topics of two research fields	Topic model with separate and correlated domain topics
+deep	silkroad	NSCR	ST; P, X	Embeddings of bridge users	Neural collaborative ranking; embeddings spread over the social network
+deep	etl	ETL	DT; U	Joint distribution of user behaviour	Equivalent transformation between the preferences of the two domains
+deep	itemset_map	CGN	DT; U	Personalised item sets	Two generators map a user's item set to the other domain and back
+deep	meta_adv	MAFCDR	ST, CS; U	Long- and short-term user features	Personalised bridge combined with a meta-adversarial network
+deep	dcdir	DCDIR	ST, CS; U	Dynamic user interests	Mapping by a multi-layer perceptron; meta-paths over a product knowledge graph
+deep	insurance_hin	HCDIR	ST, CS; U	Dynamic user interests	Mapping to a target encoded by a heterogeneous information network
+deep	cccfnet	CCCFNet	MT; n.s., X	Collaborative and content factors	Factorisation framework embedded in a multi-view network
+deep	tmh	TMH	ST; n.s., X	Source knowledge and text	Memory module for text and a selective transfer network
+deep	acdn	ACDN	DT; U	Aesthetic preferences	Cross-connected networks sharing aesthetic-preference parameters
+deep	gadtcdr_unified	GA	DT, MT; U or I	Embeddings of common entities	Graph embedding per domain; element-wise attention combines the views
+deep	dnn_ecommerce	DNN framework	ST, CS; U	Text-based user vectors	Deep network on users shared by an advertising platform and a shop
+deep	fashion_cd	Research plan	ST; X	Visual and textual item features	Segmentation and text integration proposed for fashion; no evaluation in the abstract
+deep	multilayer_graph	C3R	MT; U	Individual and group knowledge	User communities detected on a multi-layer graph of social networks
+deep	app_mgnn	DMGE	MT; n.s.	App embeddings	Multi-graph neural network with adaptive domain weights
+deep	chiasmal	Chiasmal embedding	MT; X	Item relations	Knowledge-graph embedding with a binding rule for items of all domains
+deep	ckg_gat	PGACKG	n.s.; X	Preference-aware entity embeddings	Graph attention over a collaborative knowledge graph
+deep	m2gnn	M2GNN	MT; X	Tag-based semantics	Hierarchical metapath aggregation on a graph of users, items and tags
+deep	progressive_align	SEAGULL	DT; P	Structural relations among users	Message passing on a unified graph with progressive alignment
+deep	ftlgnn	FTL-GNN	n.s.; U	Representations of several depths	Each propagation depth is an expert weighted online
+deep	amazonkg	Amazon-KG	MT; X	Knowledge graph of items	Data set that links Amazon items to a knowledge graph; no model
+deep	ai_assistant	KG-enhanced MDR	MT; X	Interactions elsewhere and external facts	Multi-domain model unified with a knowledge graph
+deep	aft	AFT	MT; n.s.	Feature translations between domains	Generator with domain-specific masks against a multi-domain discriminator
+deep	dadan	DA-DAN	ST, Seq; N	Sequential patterns	Self-attention encoders aligned by a dual adversarial network
+deep	ddan	DA-CDR	DT; n.s.	Shared user and item spaces	Domain discriminators plus orthogonal domain-specific encoders
+deep	dual_adv	DAA	ST; n.s.	Domain-invariant features	Two discriminators align the target model with a pre-trained source model
+deep	domain_uncertainty	WCDR	n.s.	User and item distributions	Gaussian embeddings with shared and specific domain distributions in Wasserstein space
+deep	obalign	Behavioural alignment	ST; N	Behavioural profiles	Each target user is matched to a source user with a similar profile
+deep	tckt	TCKT	ST, CS, Seq; n.s.	Behaviour patterns of third-party data	Pre-training on a geographic tree and dual-channel domain adaptation
+deep	dida	DIDA-CDR	DT; n.s.	Shared, independent and specific preferences	Interpolative augmentation of user representations and disentanglement
+deep	dr_mtcdr	DR-MTCDR	MT; n.s.	Domain-shared information	Disentangled shared and specific representations of several domains
+deep	crossaug	CrossAug	DT; n.s.	Domain-shared representations	Cross-reconstructed augmentation with projection to a joint space
+deep	coherence_dis	CoPD	n.s.; X	Shared item attributes	Coherence constraints guide the disentanglement of user preferences
+deep	ucl_robust	UCLR	MT; n.s.	Global user embeddings	Pre-training across domains and a user-aware contrastive autoencoder
+deep	diffmsr	Diff-MSR	MT, CS	Embeddings from data-rich scenarios	Diffusion model with a classifier generates embeddings for cold-start scenarios
+deep	gmflow	GMFlowRec	MT, Seq; n.s.	Domain-aware transition patterns	Gaussian mixture flow matching with a domain-aligned prior
+deep	horizonrec	HorizonRec	DT, Seq; n.s.	Source, target and mixed preferences	Diffusion conditioned on retrieved behaviour distributions
+deep	false_neg	RealHNS	n.s.	Source preference in negative sampling	Selectors remove false and keep real hard negatives; model-agnostic
+deep	domain_gap	SDSP	MT; n.s.	Knowledge of similar domains only	Prototype-based domain distance selects the sources dynamically
+deep	aread	AREAD	MT; n.s.	Expert networks at several levels	Expert masks pruned per domain; counterfactual augmentation of minor domains
+deep	causal_meta	Meta-causal transfer	ST; N	Causal mechanism	Mechanism over meta-representations applied to a target unknown in training
+deep	causal_ood	CDCOR	n.s.	Domain-shared causal preferences	Domain-adversarial network and causal structure learner
+deep	cd2cdr	CD2CDR	DT; n.s.	Deconfounded preferences	Disentangled confounders and backdoor adjustment
+scenario	cmvcdsr	CMVCDR	Seq; n.s.	Domain-invariant general interests	Static and sequential view with a cross-domain contrastive objective
+scenario	dream	DREAM	Seq; U	Single- and cross-domain preferences	Extraction attention decouples them; supervised contrastive loss
+scenario	mgcl	MGCL	Seq; n.s.	Item and user views of both domains	Contrast between sequence graph and cross-domain global graph
+scenario	mimie	Multi-interest alignment	Seq; N	Several interests per user	Internal multi-interest extraction and external distribution alignment
+scenario	rl_sa	RL-ISN	Seq; U (shared account)	Relevant source behaviour	Hierarchical reinforcement-learning filter on latent users
+scenario	tiger_sa	TiDA-GCN	Seq; U (shared account)	User-specific node representations	Domain-aware graph convolution with time intervals
+scenario	tl_cdsr	TJAPL	ST, Seq; U	Sequences of several source domains	Joint attentive preference learning in source and target
+scenario	hgn_cdsr	HGNCDSR	Seq; n.s.	Single- and cross-domain interests	Hierarchical feature and instance gating
+scenario	hgtl	Graph transfer	Seq; X	Relations of users, items and categories	Heterogeneous graph with edge expansion and meta-paths
+scenario	image_fusion	IFCDSR	Seq; X	Visual item features	Frozen image encoder; attention within and across domains
+scenario	revisit_sa	Multi-objective attention	Seq; n.s.	Cross-domain attention scores	Self-attention trained as a multi-objective problem, without extra modules
+scenario	exhans	EXHANS	Seq; n.s.	Source preference in negative sampling	Exploration of hard negatives and popularity-based correction
+scenario	partial_align	Partial alignment	Seq; n.s.	Transferable parts of item representations	Model-agnostic alignment that leaves domain-specific parts apart
+scenario	threemn	3MN	MT, multi-task	Scenario and task knowledge	Three meta networks generate parameters
+scenario	hierrec	HierRec	MT	Explicit and implicit scenario patterns	Dynamic weights and hierarchical scenario-aware modules
+scenario	d3	D3	MT	Domain-sensitive features	Attention-based adaptation, fusion gate and balancing of the domains
+scenario	mmfi	MMFI	MT, multi-task	Feature interactions	Scenario- and task-aware attention over interaction pairs
+scenario	scenariowise	Scenario-Wise Rec	MT	--	Benchmark of 12 models on 6 public data sets; no new model
+llm	cgpt_prompt	PGPRec	ST; n.s.	Pre-trained graph embeddings	Contrastive pre-training; personalised graph prompts are tuned
+llm	llm_bias	Bias study	MT; n.s.	Knowledge in the language model	Evaluation of bias and beyond-accuracy measures; no new model
+trust	distill_privacy	Prototype distillation	ST, CS; n.s.	User-irrelevant prototypes	Conditional model inversion distils prototypes from the source model
+trust	wearables	PPCDHWRec	ST; U	Domain-dependent and -independent features	Factorisation of protected auxiliary ratings
+trust	fedctr	FedCTR	ST (CTR); U	Platform-wise user embeddings	Local user models, server aggregation, local differential privacy
+trust	fed_cocluster	FPPDM	MT; U	Preference distributions	Local distribution modelling and aggregation with co-clustering
+trust	copyattack_plus	CopyAttack+	attack; I	User profiles of another domain	Selected real profiles are copied to promote an item
+classical	sahu_indep	Shared tri-factorisation	ST; U	Domain-independent user factors	Joint tri-factorisation with one user factor matrix; a weight on the source loss limits negative transfer
+classical	sahu_profile	UP-CDRS	ST; X	User profiles (demographics, ratings, item content)	Probabilistic latent factor model of both domains linked through the profiles

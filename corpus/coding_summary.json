@@ -1,0 +1,401 @@
+{
+ "n": 1164,
+ "n_with_abstract": 876,
+ "family_primary": {
+  "unspecified": 202,
+  "classical": 185,
+  "shared_deep": 180,
+  "disentangled_contrastive": 145,
+  "llm": 114,
+  "graph": 110,
+  "adversarial": 67,
+  "mapping": 57,
+  "generative": 50,
+  "causal": 33,
+  "meta": 21
+ },
+ "family_multilabel": {
+  "shared_deep": 553,
+  "classical": 316,
+  "disentangled_contrastive": 246,
+  "graph": 170,
+  "mapping": 135,
+  "llm": 130,
+  "adversarial": 126,
+  "generative": 58,
+  "causal": 49,
+  "meta": 36
+ },
+ "scenario": {
+  "cold_start": 312,
+  "sequential": 195,
+  "multi_domain": 178,
+  "multimodal": 139,
+  "non_overlap": 92,
+  "dual_target": 84,
+  "industrial": 80,
+  "ctr": 65,
+  "partial_overlap": 22,
+  "cross_market": 14
+ },
+ "concerns": {
+  "robustness": 178,
+  "privacy": 115,
+  "negative_transfer": 68,
+  "fairness": 60,
+  "explainability": 44
+ },
+ "datasets_in_abstract": {
+  "Amazon": 118,
+  "Douban": 35,
+  "MovieLens": 21,
+  "Alibaba/Taobao/Tmall": 18,
+  "Yelp": 8,
+  "Tencent/WeChat": 5,
+  "Epinions": 4,
+  "Meituan": 3,
+  "Book-Crossing": 3,
+  "HVIDEO": 2,
+  "Kuaishou/KuaiRand": 2,
+  "Netflix": 2
+ },
+ "venue_short": {
+  "Other": 568,
+  "LNCS": 79,
+  "CIKM": 64,
+  "SIGIR": 54,
+  "WWW": 48,
+  "RecSys": 45,
+  "KDD": 38,
+  "TKDE": 31,
+  "TOIS": 31,
+  "AAAI": 29,
+  "WSDM": 25,
+  "IEEE Access": 25,
+  "ESWA": 24,
+  "ICDM": 18,
+  "KBS": 18,
+  "arXiv": 11,
+  "TKDD": 10,
+  "Neurocomputing": 10,
+  "IJCAI": 9,
+  "Inf. Sci.": 9,
+  "ICDE": 8,
+  "IPM": 7,
+  "NeurIPS/ICML/ICLR": 3
+ },
+ "code_mentioned_in_abstract": 104,
+ "family_by_year": {
+  "2008": {
+   "classical": 2
+  },
+  "2009": {
+   "classical": 2
+  },
+  "2010": {
+   "classical": 1
+  },
+  "2011": {
+   "classical": 8
+  },
+  "2012": {
+   "classical": 13
+  },
+  "2013": {
+   "classical": 19,
+   "shared_deep": 1
+  },
+  "2014": {
+   "classical": 13
+  },
+  "2015": {
+   "shared_deep": 1,
+   "classical": 19
+  },
+  "2016": {
+   "classical": 20,
+   "graph": 2,
+   "shared_deep": 1
+  },
+  "2017": {
+   "mapping": 2,
+   "classical": 16,
+   "shared_deep": 2,
+   "unspecified": 13,
+   "graph": 1
+  },
+  "2018": {
+   "shared_deep": 6,
+   "unspecified": 11,
+   "generative": 1,
+   "adversarial": 1,
+   "classical": 11,
+   "mapping": 3
+  },
+  "2019": {
+   "shared_deep": 13,
+   "mapping": 6,
+   "adversarial": 5,
+   "classical": 13,
+   "unspecified": 4,
+   "generative": 2
+  },
+  "2020": {
+   "disentangled_contrastive": 3,
+   "shared_deep": 17,
+   "graph": 6,
+   "unspecified": 7,
+   "adversarial": 5,
+   "mapping": 4,
+   "classical": 9
+  },
+  "2021": {
+   "mapping": 5,
+   "graph": 12,
+   "disentangled_contrastive": 2,
+   "shared_deep": 15,
+   "adversarial": 7,
+   "unspecified": 10,
+   "classical": 10,
+   "generative": 2,
+   "llm": 1,
+   "causal": 1
+  },
+  "2022": {
+   "disentangled_contrastive": 11,
+   "generative": 4,
+   "mapping": 3,
+   "shared_deep": 11,
+   "graph": 12,
+   "unspecified": 12,
+   "adversarial": 6,
+   "causal": 2,
+   "meta": 2,
+   "classical": 3
+  },
+  "2023": {
+   "shared_deep": 12,
+   "graph": 13,
+   "disentangled_contrastive": 26,
+   "adversarial": 12,
+   "llm": 8,
+   "unspecified": 21,
+   "causal": 6,
+   "classical": 4,
+   "meta": 5,
+   "generative": 3,
+   "mapping": 4
+  },
+  "2024": {
+   "disentangled_contrastive": 39,
+   "graph": 19,
+   "llm": 16,
+   "shared_deep": 32,
+   "meta": 4,
+   "classical": 7,
+   "unspecified": 40,
+   "generative": 5,
+   "adversarial": 14,
+   "causal": 8,
+   "mapping": 7
+  },
+  "2025": {
+   "llm": 40,
+   "graph": 28,
+   "generative": 16,
+   "disentangled_contrastive": 33,
+   "shared_deep": 35,
+   "causal": 8,
+   "adversarial": 9,
+   "unspecified": 45,
+   "mapping": 10,
+   "classical": 8,
+   "meta": 4
+  },
+  "2026": {
+   "llm": 49,
+   "graph": 17,
+   "unspecified": 39,
+   "shared_deep": 34,
+   "generative": 17,
+   "disentangled_contrastive": 31,
+   "classical": 7,
+   "meta": 6,
+   "mapping": 13,
+   "adversarial": 8,
+   "causal": 8
+  }
+ },
+ "scenario_by_year": {
+  "2008": {
+   "multi_domain": 1
+  },
+  "2009": {
+   "cold_start": 1
+  },
+  "2010": {
+   "cold_start": 1
+  },
+  "2011": {
+   "multimodal": 2,
+   "multi_domain": 2,
+   "cold_start": 1
+  },
+  "2012": {
+   "multi_domain": 1,
+   "industrial": 1,
+   "cold_start": 1
+  },
+  "2013": {
+   "cold_start": 4,
+   "multi_domain": 2
+  },
+  "2014": {
+   "cold_start": 3,
+   "multimodal": 1,
+   "non_overlap": 1
+  },
+  "2015": {
+   "cold_start": 6,
+   "industrial": 1,
+   "multimodal": 3,
+   "multi_domain": 1
+  },
+  "2016": {
+   "cold_start": 6,
+   "multi_domain": 2,
+   "industrial": 1,
+   "dual_target": 1,
+   "non_overlap": 2
+  },
+  "2017": {
+   "partial_overlap": 1,
+   "cold_start": 8,
+   "multimodal": 4,
+   "ctr": 2,
+   "sequential": 1,
+   "non_overlap": 1,
+   "multi_domain": 1
+  },
+  "2018": {
+   "non_overlap": 1,
+   "partial_overlap": 1,
+   "cold_start": 9,
+   "multi_domain": 2,
+   "industrial": 1,
+   "dual_target": 1,
+   "multimodal": 1
+  },
+  "2019": {
+   "dual_target": 4,
+   "cold_start": 17,
+   "multimodal": 9,
+   "sequential": 4
+  },
+  "2020": {
+   "dual_target": 4,
+   "cold_start": 18,
+   "multimodal": 7,
+   "sequential": 5,
+   "ctr": 1,
+   "industrial": 3,
+   "multi_domain": 3,
+   "cross_market": 1,
+   "non_overlap": 1
+  },
+  "2021": {
+   "cold_start": 17,
+   "sequential": 6,
+   "partial_overlap": 3,
+   "industrial": 5,
+   "non_overlap": 5,
+   "dual_target": 7,
+   "multi_domain": 3,
+   "ctr": 2,
+   "cross_market": 1,
+   "multimodal": 4
+  },
+  "2022": {
+   "dual_target": 10,
+   "sequential": 4,
+   "cold_start": 17,
+   "non_overlap": 5,
+   "partial_overlap": 1,
+   "multi_domain": 14,
+   "ctr": 8,
+   "industrial": 7,
+   "multimodal": 3,
+   "cross_market": 1
+  },
+  "2023": {
+   "multi_domain": 21,
+   "industrial": 14,
+   "cold_start": 39,
+   "sequential": 29,
+   "non_overlap": 13,
+   "dual_target": 11,
+   "partial_overlap": 2,
+   "ctr": 7,
+   "multimodal": 9,
+   "cross_market": 2
+  },
+  "2024": {
+   "multi_domain": 34,
+   "cold_start": 52,
+   "dual_target": 23,
+   "non_overlap": 18,
+   "sequential": 25,
+   "multimodal": 19,
+   "ctr": 13,
+   "industrial": 16,
+   "partial_overlap": 7,
+   "cross_market": 2
+  },
+  "2025": {
+   "sequential": 63,
+   "non_overlap": 22,
+   "multimodal": 38,
+   "multi_domain": 51,
+   "ctr": 19,
+   "industrial": 15,
+   "cold_start": 56,
+   "dual_target": 15,
+   "partial_overlap": 4,
+   "cross_market": 1
+  },
+  "2026": {
+   "sequential": 58,
+   "ctr": 13,
+   "industrial": 16,
+   "multimodal": 39,
+   "multi_domain": 40,
+   "cold_start": 56,
+   "dual_target": 8,
+   "non_overlap": 23,
+   "cross_market": 6,
+   "partial_overlap": 3
+  }
+ },
+ "per_year": {
+  "2008": 2,
+  "2009": 2,
+  "2010": 1,
+  "2011": 8,
+  "2012": 13,
+  "2013": 20,
+  "2014": 13,
+  "2015": 20,
+  "2016": 23,
+  "2017": 34,
+  "2018": 33,
+  "2019": 43,
+  "2020": 51,
+  "2021": 65,
+  "2022": 66,
+  "2023": 114,
+  "2024": 191,
+  "2025": 236,
+  "2026": 229
+ },
+ "share_2023_2026": 0.6615
+}

@@ -1,0 +1,64 @@
+\paragraph{OpenAlex (works endpoint, \texttt{filter=})}
+\begin{itemize}[leftmargin=*,nosep]\footnotesize
+\item[Q1] \path|title_and_abstract.search:"cross-domain recommendation",publication_year:2008-2026| [941]
+\item[Q2] \path|title_and_abstract.search:"cross-domain recommender",publication_year:2008-2026| [185]
+\item[Q3] \path|title_and_abstract.search:"cross-domain collaborative filtering",publication_year:2008-2026| [88]
+\item[Q4] \path|title_and_abstract.search:"cross-domain sequential recommendation",publication_year:2008-2026| [138]
+\item[Q5] \path|title_and_abstract.search:"multi-domain recommendation",publication_year:2008-2026| [83]
+\item[Q6] \path|title_and_abstract.search:"cross-domain CTR prediction",publication_year:2008-2026| [11]
+\item[Q7] \path|title_and_abstract.search:"cross-domain click-through rate",publication_year:2008-2026| [10]
+\item[Q8] \path|title_and_abstract.search:"cross-market recommendation",publication_year:2008-2026| [19]
+\item[Q9] \path|title_and_abstract.search:"multi-scenario recommendation",publication_year:2008-2026| [38]
+\item[Q10] \path|title_and_abstract.search:"dual-target cross-domain",publication_year:2008-2026| [32]
+\item[Q11] \path|title_and_abstract.search:"transfer learning" AND "collaborative filtering",publication_year:2008-2026| [135]
+\item[Q12] \path|title_and_abstract.search:"cross-domain" AND "cold-start recommendation",publication_year:2008-2026| [45]
+\item[Q13] \path|title_and_abstract.search:"cross-domain" AND "recommendation",publication_year:2008-2026| [2231]
+\end{itemize}
+\paragraph{Semantic Scholar (bulk search endpoint, \texttt{query=}, year 2008--2026)}
+\begin{itemize}[leftmargin=*,nosep]\footnotesize
+\item[Q1] \path|"cross-domain recommendation"| [854]
+\item[Q2] \path|"cross-domain recommender"| [174]
+\item[Q3] \path|"cross-domain collaborative filtering"| [90]
+\item[Q4] \path|"cross-domain sequential recommendation"| [132]
+\item[Q5] \path|"multi-domain recommendation"| [81]
+\item[Q6] \path|"cross-domain CTR prediction"| [11]
+\item[Q7] \path|"cross-domain click-through rate"| [8]
+\item[Q8] \path|"cross-market recommendation"| [17]
+\item[Q9] \path|"multi-scenario recommendation"| [33]
+\item[Q10] \path|"dual-target cross-domain"| [28]
+\item[Q11] \path|"transfer learning" + "collaborative filtering"| [122]
+\item[Q12] \path|"cross-domain" + "cold-start recommendation"| [42]
+\item[Q13] \path|"cross-domain" + "recommendation"| [1815]
+\end{itemize}
+\paragraph{arXiv (API, \texttt{search\_query=}; year filter applied after retrieval)}
+\begin{itemize}[leftmargin=*,nosep]\footnotesize
+\item[Q1] \path|(ti:"cross-domain recommendation" OR abs:"cross-domain recommendation")| [175]
+\item[Q2] \path|(ti:"cross-domain recommender" OR abs:"cross-domain recommender")| [175]
+\item[Q3] \path|(ti:"cross-domain collaborative filtering" OR abs:"cross-domain collaborative filtering")| [11]
+\item[Q4] \path|(ti:"cross-domain sequential recommendation" OR abs:"cross-domain sequential recommendation")| [54]
+\item[Q5] \path|(ti:"multi-domain recommendation" OR abs:"multi-domain recommendation")| [34]
+\item[Q6] \path|(ti:"cross-domain CTR prediction" OR abs:"cross-domain CTR prediction")| [7]
+\item[Q7] \path|(ti:"cross-domain click-through rate" OR abs:"cross-domain click-through rate")| [7]
+\item[Q8] \path|(ti:"cross-market recommendation" OR abs:"cross-market recommendation")| [8]
+\item[Q9] \path|(ti:"multi-scenario recommendation" OR abs:"multi-scenario recommendation")| [15]
+\item[Q10] \path|(ti:"dual-target cross-domain" OR abs:"dual-target cross-domain")| [3]
+\item[Q11] \path|(ti:"transfer learning" OR abs:"transfer learning") AND (ti:"collaborative filtering" OR abs:"collaborative filtering")| [7]
+\item[Q12] \path|(ti:"cross-domain" OR abs:"cross-domain") AND (ti:"cold-start recommendation" OR abs:"cold-start recommendation")| [11]
+\item[Q13] \path|(ti:"cross-domain" OR abs:"cross-domain") AND (ti:"recommendation" OR abs:"recommendation")| [371]
+\end{itemize}
+\paragraph{Crossref (works endpoint, relevance order, first 2{,}000 records per query, kept only when the title matches the cross-domain and recommendation patterns)}
+\begin{itemize}[leftmargin=*,nosep]\footnotesize
+\item[Q1] \path|query.bibliographic=cross-domain recommendation| [674]
+\item[Q2] \path|query.bibliographic=cross-domain recommender| [197]
+\item[Q3] \path|query.bibliographic=cross-domain collaborative filtering| [68]
+\item[Q4] \path|query.bibliographic=cross-domain sequential recommendation| [652]
+\item[Q5] \path|query.bibliographic=multi-domain recommendation| [452]
+\item[Q6] \path|query.bibliographic=cross-domain CTR prediction| [90]
+\item[Q7] \path|query.bibliographic=cross-domain click-through rate| [81]
+\item[Q8] \path|query.bibliographic=cross-market recommendation| [639]
+\item[Q9] \path|query.bibliographic=multi-scenario recommendation| [50]
+\item[Q10] \path|query.bibliographic=dual-target cross-domain| [105]
+\item[Q11] \path|query.bibliographic=transfer learning collaborative filtering| [35]
+\item[Q12] \path|query.bibliographic=cross-domain cold-start recommendation| [630]
+\item[Q13] \path|query.bibliographic=cross-domain recommendation| [674]
+\end{itemize}

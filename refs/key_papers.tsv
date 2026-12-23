@@ -1,0 +1,290 @@
+key	year	title
+# --- prior surveys and methodology
+sv_fernandez	2012	Cross-domain recommender systems: A survey of the State of the Art
+sv_li	2011	Cross-Domain Collaborative Filtering: A Brief Survey
+sv_cantador	2015	Cross-Domain Recommender Systems
+sv_pan	2016	A survey of transfer learning for collaborative recommendation with auxiliary data
+sv_khan	2017	Cross Domain Recommender Systems: A Systematic Literature Review
+sv_zhu	2021	Cross-Domain Recommendation: Challenges, Progress, and Prospects
+sv_zang	2022	A Survey on Cross-domain Recommendation: Taxonomies, Methods, and Future Directions
+sv_chen_cdsr	2024	A Survey on Cross-Domain Sequential Recommendation
+sv_dl_slr	2024	A systematic review of the literature on deep learning approaches for cross-domain recommender systems
+sv_zhang	2025	A Comprehensive Survey on Cross-Domain Recommendation: Taxonomy, Progress, and Prospects
+sv_fedcdr	2026	A Survey on Federated Cross-Domain Recommendation
+sv_dlrs	2019	Deep Learning Based Recommender System: A Survey and New Perspectives
+sv_llmrec	2024	A Survey on Large Language Models for Recommendation
+sv_llmera	2024	Recommender Systems in the Era of Large Language Models (LLMs)
+sv_transfer	2010	A Survey on Transfer Learning
+sv_gnnrec	2022	Graph Neural Networks in Recommender Systems: A Survey
+prisma	2021	The PRISMA 2020 statement: an updated guideline for reporting systematic reviews
+kitchenham	2009	Systematic literature reviews in software engineering - A systematic literature review
+wohlin	2014	Guidelines for snowballing in systematic literature studies and a replication in software engineering
+# --- single-domain preliminaries
+mf	2009	Matrix Factorization Techniques for Recommender Systems
+bpr	2009	BPR: Bayesian Personalized Ranking from Implicit Feedback
+ncf	2017	Neural Collaborative Filtering
+lightgcn	2020	LightGCN: Simplifying and Powering Graph Convolution Network for Recommendation
+sasrec	2018	Self-Attentive Sequential Recommendation
+bert4rec	2019	BERT4Rec: Sequential Recommendation with Bidirectional Encoder Representations from Transformer
+din	2018	Deep Interest Network for Click-Through Rate Prediction
+# --- classical
+cmf	2008	Relational learning via collective matrix factorization
+berkovsky	2008	Mediation of user models for enhanced personalization in recommender systems
+cbt	2009	Can movies and books collaborate? Cross-domain collaborative filtering for sparsity reduction
+rmgm	2009	Transfer learning for collaborative filtering via a rating-matrix generative model
+cst	2010	Transfer Learning in Collaborative Filtering for Sparsity Reduction
+tcf	2011	Transfer learning to predict missing ratings via heterogeneous user feedbacks
+tl_uncertain	2012	Transfer Learning in Collaborative Filtering with Uncertain Ratings
+cdtf	2013	Personalized recommendation via cross-domain triadic factorization
+clfm	2013	Cross-Domain Recommendation via Cluster-Level Latent Factor Model
+cdfm	2014	Cross-Domain Collaborative Filtering with Factorization Machines
+tagcdcf	2011	Tags as Bridges between Domains: Improving Recommendation with Tag-Induced Cross-Domain Collaborative Filtering
+cremonesi	2011	Cross-Domain Recommender Systems
+winoto	2008	If You Like the Devil Wears Prada the Book, Will You also Enjoy the Devil Wears Prada the Movie? A Study of Cross-Domain Recommendations
+talmud	2012	TALMUD: transfer learning for multiple domains
+selective_tl	2012	Selective Transfer Learning for Cross Domain Recommendation
+active_tl	2013	Active Transfer Learning for Cross-System Recommendation
+cdcf_time	2011	Cross-domain collaborative filtering over time
+tags_mf	2014	Exploiting Social Tags in Matrix Factorization Models for Cross-domain Collaborative Filtering
+enrich_tags	2013	Cold-Start Management with Cross-Domain Collaborative Filtering and Tags
+tango	2015	It Takes Two to Tango: An Exploration of Domain Pairs for Cross-Domain Collaborative Filtering
+nooverlap_myth	2014	Cross-domain recommendations without overlapping data: myth or reality?
+social_transfer	2015	Social Recommendation with Cross-Domain Transferable Knowledge
+multi_domain_kdd	2013	Making recommendations from multiple domains
+consistent_transfer	2017	A cross-domain recommender system with consistent information transfer
+metadata_mf	2019	Addressing the user cold start with cross-domain collaborative filtering: exploiting item metadata in matrix factorization
+mirbakhsh	2015	Improving Top-N Recommendation for Cold-Start Users via Cross-Domain Information
+robust_tl	2018	Robust Transfer Learning for Cross-domain Collaborative Filtering Using Multiple Rating Patterns Approximation
+facebook_cd	2013	Facebook single and cross domain data for recommendation systems
+sparsity_overlap	2017	An empirical study on the effect of data sparsity and data overlap on cross domain collaborative filtering performance
+kernel_transfer	2018	A Cross-Domain Recommender System With Kernel-Induced Knowledge Transfer for Overlapping Entities
+# --- deep: mapping
+mvdnn	2015	A Multi-View Deep Learning Approach for Cross Domain User Modeling in Recommendation Systems
+emcdr	2017	Cross-Domain Recommendation: An Embedding and Mapping Approach
+sscdr	2019	Semi-Supervised Learning for Cross-Domain Recommendation to Cold-Start Users
+dcdcsr	2018	A Deep Framework for Cross-Domain and Cross-System Recommendations
+tmcdr	2021	Transfer-Meta Framework for Cross-domain Recommendation to Cold-Start Users
+ptupcdr	2022	Personalized Transfer of User Preferences for Cross-domain Recommendation
+rcdfm	2019	Deeply Fusing Reviews and Contents for Cold Start Users in Cross-Domain Recommendation Systems
+catn	2020	CATN: Cross-Domain Recommendation for Cold-Start Users via Aspect Transfer Network
+silkroad	2017	Item Silk Road: Recommending Items from Information Domains to Social Users
+etl	2023	Toward Equivalent Transformation of User Preferences in Cross Domain Recommendation
+cdrnp	2024	CDRNP: Cross-Domain Recommendation to Cold-Start Users via Neural Process
+mimnet	2024	MIMNet: Multi-interest Meta Network with Multi-granularity Target-guided Attention for cross-domain recommendation
+jpedet	2024	Learning Accurate and Bidirectional Transformation via Dynamic Embedding Transportation for Cross-Domain Recommendation
+udmcf	2024	User Distribution Mapping Modelling with Collaborative Filtering for Cross Domain Recommendation
+itemset_map	2020	Learning Personalized Itemset Mapping for Cross-Domain Recommendation
+# --- deep: shared representation / cross connections
+conet	2018	CoNet: Collaborative Cross Networks for Cross-Domain Recommendation
+cccfnet	2017	CCCFNet: A Content-Boosted Collaborative Filtering Neural Network for Cross Domain Recommender Systems
+dtcdr	2019	DTCDR: A Framework for Dual-Target Cross-Domain Recommendation
+ddtcdr	2020	DDTCDR: Deep Dual Transfer Cross Domain Recommendation
+tmh	2019	Transfer Meets Hybrid: A Synthetic Approach for Cross-Domain Collaborative Filtering with Text
+acdn	2020	Exploiting Aesthetic Preference in Deep Cross Networks for Cross-domain Recommendation
+dml	2021	Dual Metric Learning for Effective and Efficient Cross-Domain Recommendations
+crossstitch	2016	Cross-Stitch Networks for Multi-task Learning
+mmoe	2018	Modeling Task Relationships in Multi-task Learning with Multi-gate Mixture-of-Experts
+ple	2020	Progressive Layered Extraction (PLE): A Novel Multi-Task Learning (MTL) Model for Personalized Recommendations
+contextual_inv	2020	Transfer Learning via Contextual Invariants for One-to-Many Cross-Domain Recommendation
+gadtcdr	2020	A Graphical and Attentional Framework for Dual-Target Cross-Domain Recommendation
+gadtcdr_unified	2021	A Unified Framework for Cross-Domain and Cross-System Recommendations
+# --- deep: graph
+ppgn	2019	Cross-Domain Recommendation via Preference Propagation GraphNet
+bitgcf	2020	Cross Domain Recommendation via Bi-directional Transfer Graph Collaborative Filtering Networks
+herograph	2020	HeroGRAPH: A Heterogeneous Graph Framework for Multi-Target Cross-Domain Recommendation
+dagcn	2021	DA-GCN: A Domain-aware Attentive Graph Convolution Network for Shared-account Cross-domain Sequential Recommendation
+pcrec	2021	Pre-training Graph Neural Network for Cross Domain Recommendation
+coast	2023	Cross-domain recommendation via user interest alignment
+iihgcn	2023	Intra and Inter Domain HyperGraph Convolutional Network for Cross-Domain Recommendation
+multilayer_graph	2017	Cross-Domain Recommendation via Clustering on Multi-Layer Graphs
+ckg_gat	2023	Preference-aware Graph Attention Networks for Cross-Domain Recommendations with Collaborative Knowledge Graph
+chiasmal	2023	Cross-domain knowledge graph chiasmal embedding for multi-domain item-item recommendation
+progressive_align	2023	Cross-Domain Recommendation via Progressive Structural Alignment
+m2gnn	2023	M2GNN: Metapath and Multi-interest Aggregated Graph Neural Network for Tag-based Cross-domain Recommendation
+app_mgnn	2021	Mobile App Cross-Domain Recommendation with Multi-Graph Neural Network
+# --- deep: adversarial / domain adaptation
+dann	2016	Domain-Adversarial Training of Neural Networks
+kanagawa	2019	Cross-Domain Recommendation via Deep Domain Adaptation
+darec	2019	DARec: Deep Domain Adaptation for Cross-Domain Recommendation via Transferring Rating Patterns
+recsysdan	2019	RecSys-DAN: Discriminative Adversarial Networks for Cross-Domain Recommender Systems
+recguru	2022	RecGURU: Adversarial Learning of Generalized User Representations for Cross-Domain Recommendation
+stein	2021	Leveraging Distribution Alignment via Stein Path for Cross-Domain Cold-Start Recommendation
+aft	2021	Adversarial Feature Translation for Multi-domain Recommendation
+ddan	2021	A Deep Dual Adversarial Network for Cross-Domain Recommendation
+gwcdr	2022	Gromov-Wasserstein Guided Representation Learning for Cross-Domain Recommendation
+dual_adv	2024	Cross-domain Recommendation via Dual Adversarial Adaptation
+dadan	2023	DA-DAN: A Dual Adversarial Domain Adaption Network for Unsupervised Non-overlapping Cross-domain Recommendation
+anchor_link	2023	Beyond the Overlapping Users: Cross-Domain Recommendation via Adaptive Anchor Link Learning
+# --- deep: disentangled / contrastive
+disencdr	2022	DisenCDR: Learning Disentangled Representations for Cross-Domain Recommendation
+cdrib	2022	Cross-Domain Recommendation to Cold-Start Users via Variational Information Bottleneck
+ccdr	2022	Contrastive Cross-domain Recommendation in Matching
+unicdr	2023	Towards Universal Cross-Domain Recommendation
+vdea	2022	Exploiting Variational Domain-Invariant User Embedding for Partially Overlapped Cross Domain Recommendation
+cfaa	2022	Collaborative Filtering with Attribution Alignment for Review-based Non-overlapped Cross Domain Recommendation
+dr_mtcdr	2023	Disentangled Representations Learning for Multi-target Cross-domain Recommendation
+dida	2023	Domain Disentanglement with Interpolative Data Augmentation for Dual-Target Cross-Domain Recommendation
+semi	2021	Review-Based Domain Disentanglement without Duplicate Users or Contexts for Cross-Domain Recommendation
+disco	2025	DisCo: Graph-Based Disentangled Contrastive Learning for Cold-Start Cross-Domain Recommendation
+ucl_robust	2024	Not All Embeddings are Created Equal: Towards Robust Cross-domain Recommendation via Contrastive Learning
+ddcdr	2024	DDCDR: A Disentangle-based Distillation Framework for Cross-Domain Recommendation
+crossaug	2024	Cross-reconstructed Augmentation for Dual-target Cross-domain Recommendation
+coherence_dis	2024	Coherence-guided Preference Disentanglement for Cross-domain Recommendations
+sup_disent	2025	Enhancing Transferability and Consistency in Cross-Domain Recommendations via Supervised Disentanglement
+catart	2022	One for All, All for One: Learning and Transferring User Embeddings for Cross-Domain Recommendation
+cgpt_prompt	2023	Contrastive Graph Prompt-tuning for Cross-domain Recommendation
+# --- deep: generative
+savae	2021	Towards Source-Aligned Variational Models for Cross-Domain Recommendation
+ddpm	2020	Denoising Diffusion Probabilistic Models
+diffcdr	2024	Diffusion Cross-domain Recommendation
+dmcdr	2025	Exploring Preference-Guided Diffusion Model for Cross-Domain Recommendation
+cdcdr	2025	CD-CDR: Conditional Diffusion-based Item Generation for Cross-Domain Recommendation
+diffmsr	2024	Diff-MSR: A Diffusion Model Enhanced Paradigm for Cold-Start Multi-Scenario Recommendation
+gmflow	2025	Gaussian Mixture Flow Matching with Domain Alignment for Multi-Domain Sequential Recommendation
+horizonrec	2025	Align-for-Fusion: Harmonizing Triple Preferences via Dual-oriented Diffusion for Cross-domain Sequential Recommendation
+# --- deep: meta / causal / negative transfer
+maml	2017	Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks
+meta_adv	2024	A Meta-adversarial Framework for Cross-Domain Cold-Start Recommendation
+c2dr	2024	C²DR: Robust Cross-Domain Recommendation based on Causal Disentanglement
+causal_ident	2024	Identifiability of Cross-Domain Recommendation via Causal Subspace Disentanglement
+cd2cdr	2024	Causal Deconfounding via Confounder Disentanglement for Dual-Target Cross-Domain Recommendation
+causal_meta	2024	Transferring Causal Mechanism over Meta-representations for Target-Unknown Cross-domain Recommendation
+amid	2024	Rethinking Cross-Domain Sequential Recommendation under Open-World Assumptions
+causal_ood	2024	Cross-Domain Causal Preference Learning for Out-of-Distribution Recommendation
+debias_cdr	2021	Debiasing Learning based Cross-domain Recommendation
+aread	2025	One for Dozens: Adaptive REcommendation for All Domains with Counterfactual Augmentation
+cuttransfer	2024	Aiming at the Target: Filter Collaborative Information for Cross-Domain Recommendation
+transferability	2024	Mitigating Negative Transfer in Cross-Domain Recommendation via Knowledge Transferability Enhancement
+syncrec	2024	Pacer and Runner: Cooperative Learning Framework between Single- and Cross-Domain Sequential Recommendation
+ctl_kdd	2023	A Collaborative Transfer Learning Framework for Cross-domain Recommendation
+autotransfer	2023	AutoTransfer: Instance Transfer for Cross-Domain Recommendations
+false_neg	2023	Exploring False Hard Negative Sample in Cross-Domain Recommendation
+domain_gap	2025	Measure Domain's Gap: A Similar Domain Selection Principle for Multi-Domain Recommendation
+domain_uncertainty	2024	Modeling Domains as Distributions with Uncertainty for Cross-Domain Recommendation
+neg_transfer_cv	2019	Characterizing and Avoiding Negative Transfer
+pcgrad	2020	Gradient Surgery for Multi-Task Learning
+# --- cross-domain sequential
+pinet	2019	π-Net: A Parallel Information-sharing Network for Shared-account Cross-domain Sequential Recommendations
+psjnet	2022	Parallel Split-Join Networks for Shared Account Cross-Domain Sequential Recommendations
+mifn	2022	Mixed Information Flow for Cross-Domain Sequential Recommendations
+c2dsr	2022	Contrastive Cross-Domain Sequential Recommendation
+tricdr	2023	Triple Sequence Learning for Cross-domain Recommendation
+man	2024	Mixed Attention Network for Cross-domain Sequential Recommendation
+ddghm	2022	DDGHM: Dual Dynamic Graph with Hybrid Metric Training for Cross-Domain Sequential Recommendation
+mimie	2023	Joint Internal Multi-Interest Exploration and External Domain Alignment for Cross Domain Sequential Recommendation
+dream	2023	DREAM: Decoupled Representation via Extraction Attention Module and Supervised Contrastive Learning for Cross-Domain Sequential Recommendation
+mgcl	2023	A Multi-view Graph Contrastive Learning Framework for Cross-Domain Sequential Recommendation
+cmvcdsr	2023	Contrastive Multi-view Interest Learning for Cross-domain Sequential Recommendation
+rl_sa	2022	Reinforcement Learning-enhanced Shared-account Cross-domain Sequential Recommendation
+tiger_sa	2022	Time Interval-Enhanced Graph Neural Network for Shared-Account Cross-Domain Sequential Recommendation
+autoprompt_cdsr	2023	Automated Prompting for Non-Overlapping Cross-Domain Sequential Recommendation
+revisit_sa	2025	Revisiting Self-attention for Cross-domain Sequential Recommendation
+image_fusion	2024	Image Fusion for Cross-Domain Sequential Recommendation
+partial_align	2024	Learning Partially Aligned Item Representation for Cross-Domain Sequential Recommendation
+hgn_cdsr	2025	Hierarchical Gating Network for Cross-Domain Sequential Recommendation
+abxi	2025	ABXI: Invariant Interest Adaptation for Task-Guided Cross-Domain Sequential Recommendation
+hgtl	2025	Heterogeneous Graph Transfer Learning for Category-aware Cross-Domain Sequential Recommendation
+tl_cdsr	2024	Transfer learning in cross-domain sequential recommendation
+exhans	2025	Exploration and Exploitation of Hard Negative Samples for Cross-Domain Sequential Recommendation
+peterrec	2020	Parameter-Efficient Transfer from Sequential Behaviors for User Modeling and Recommendation
+# --- multi-domain / multi-scenario / CTR / cross-market
+star	2021	One Model to Serve All: Star Topology Adaptive Recommender for Multi-Domain CTR Prediction
+minet	2020	MiNet: Mixed Interest Network for Cross-Domain Click-Through Rate Prediction
+dasl	2021	Dual Attentive Sequential Learning for Cross-Domain Click-Through Rate Prediction
+pepnet	2023	PEPNet: Parameter and Embedding Personalized Network for Infusing with Personalized Prior Information
+hmoe	2020	Improving Multi-Scenario Learning to Rank in E-commerce by Exploiting Task Relationships in the Label Space
+m2m	2022	Leaving No One Behind: A Multi-Scenario Multi-Task Meta Learning Approach for Advertiser Modeling
+adasparse	2022	AdaSparse: Learning Adaptively Sparse Structures for Multi-Domain Click-Through Rate Prediction
+adin	2022	Adaptive Domain Interest Network for Multi-domain Recommendation
+hamur	2023	HAMUR: Hyper Adapter for Multi-Domain Recommendation
+plate	2023	PLATE: A Prompt-Enhanced Paradigm for Multi-Scenario Recommendations
+sassnet	2022	Scenario-Adaptive and Self-Supervised Model for Multi-Scenario Personalized Recommendation
+m3oe	2024	M3oE: Multi-Domain Multi-Task Mixture-of Experts Recommendation Framework
+mlora	2024	MLoRA: Multi-Domain Low-Rank Adaptive Network for CTR Prediction
+hierrec	2024	HierRec: Scenario-Aware Hierarchical Modeling for Multi-scenario Recommendations
+d3	2024	D3: A Methodological Exploration of Domain Division, Modeling, and Balance in Multi-Domain Recommendations
+edda	2023	Multi-domain Recommendation with Embedding Disentangling and Domain Alignment
+threemn	2023	3MN: Three Meta Networks for Multi-Scenario and Multi-Task Learning in Online Advertising Recommender Systems
+scenariowise	2024	Scenario-Wise Rec: A Multi-Scenario Recommendation Benchmark
+mmfi	2024	Multi-Scenario and Multi-Task Aware Feature Interaction for Recommendation System
+natr	2019	Cross-domain Recommendation Without Sharing User-relevant Data
+xmarket	2021	Cross-Market Product Recommendation
+# --- pre-trained / foundation / LLM
+zesrec	2021	Zero-Shot Recommender Systems
+unisrec	2022	Towards Universal Sequence Representation Learning for Recommender Systems
+vqrec	2023	Learning Vector-Quantized Item Representation for Transferable Sequential Recommenders
+recformer	2023	Text Is All You Need: Learning Language Representations for Sequential Recommendation
+p5	2022	Recommendation as Language Processing (RLP): A Unified Pretrain, Personalized Prompt & Predict Paradigm (P5)
+idvsmod	2023	Where to Go Next for Recommender Systems? ID- vs. Modality-based Recommender Models Revisited
+tiger	2023	Recommender Systems with Generative Retrieval
+tallrec	2023	TALLRec: An Effective and Efficient Tuning Framework to Align Large Language Model with Recommendation
+m6rec	2022	M6-Rec: Generative Pretrained Language Models are Open-Ended Recommender Systems
+llmrank	2024	Large Language Models are Zero-Shot Rankers for Recommender Systems
+llmrec_agnostic	2023	One Model for All: Large Language Models Are Domain-Agnostic Recommendation Systems
+agentcfpp	2025	AgentCF++: Memory-enhanced LLM-based Agents for Popularity-aware Cross-domain Recommendations
+llmcdsr	2025	LLMCDSR: Enhancing Cross-Domain Sequential Recommendation with Large Language Models
+llm4cdsr	2025	Bridge the Domains: Large Language Models Enhanced Cross-domain Sequential Recommendation
+urllm	2024	Exploring User Retrieval Integration towards Large Language Models for Cross-Domain Sequential Recommendation
+gencdr	2025	From IDs to Semantics: A Generative Framework for Cross-Domain Recommendation with Adaptive Semantic Tokenization
+unictr	2025	A Unified Framework for Multi-Domain CTR Prediction via Large Language Models
+llm4msr	2024	LLM4MSR: An LLM-Enhanced Paradigm for Multi-Scenario Recommendation
+llmrecg	2025	LLM-RecG: A Semantic Bias-Aware Framework for Zero-Shot Sequential Recommendation
+llm4cdr	2025	Uncovering Cross-Domain Recommendation Ability of Large Language Models
+cdr_meets_llm	2024	Cross-Domain Recommendation Meets Large Language Models
+llm_explain	2024	Instructing and Prompting Large Language Models for Explainable Cross-domain Recommendations
+recgpt	2025	RecGPT: A Foundation Model for Sequential Recommendation
+preprec	2024	A Pre-trained Zero-shot Sequential Recommendation Framework via Popularity Dynamics
+mcrpl	2024	MCRPL: A Pretrain, Prompt, and Fine-tune Paradigm for Non-overlapping Many-to-one Cross-domain Recommendation
+pfcr	2024	Prompt-enhanced Federated Content Representation Learning for Cross-domain Recommendation
+llm_bias	2024	Enhancing Cross-Domain Recommender Systems with LLMs: Evaluating Bias and Beyond-Accuracy Measures
+weaverec	2025	WeaveRec: An LLM-Based Cross-Domain Sequential Recommendation Framework with Model Merging
+zeroshot_kg	2023	Knowledge-Aware Cross-Semantic Alignment for Domain-Level Zero-Shot Recommendation
+# --- trustworthy
+pricdr	2022	Differential Private Knowledge Transfer for Privacy-Preserving Cross-Domain Recommendation
+fedct	2021	FedCT: Federated Collaborative Transfer for Recommendation
+fedcdr	2022	FedCDR: Federated Cross-Domain Recommendation for Privacy-Preserving Rating Prediction
+p2fcdr	2023	Win-Win: A Privacy-Preserving Federated Framework for Dual-Target Cross-Domain Recommendation
+ppgencdr	2023	PPGenCDR: A Stable and Robust Framework for Privacy-Preserving Cross-Domain Recommendation
+feddcsr	2024	FedDCSR: Federated Cross-domain Sequential Recommendation via Disentangled Representation Learning
+fed_graph_tois	2024	Privacy-preserving Cross-domain Recommendation with Federated Graph Learning
+fedgcdr	2024	Federated Graph Learning for Cross-Domain Recommendation
+dp_sparse	2023	Differentially Private Sparse Mapping for Privacy-Preserving Cross Domain Recommendation
+ffmsr	2025	Federated Semantic Learning for Privacy-preserving Cross-domain Recommendation
+p2dtr	2024	Enhancing Dual-Target Cross-Domain Recommendation with Federated Privacy-Preserving Learning
+distill_privacy	2025	Privacy-Friendly Cross-Domain Recommendation via Distilling User-irrelevant Information
+fed_cocluster	2023	Federated Probabilistic Preference Distribution Modelling with Compactness Co-Clustering for Privacy-Preserving Multi-Domain Recommendation
+fedctr	2022	FedCTR: Federated Native Ad CTR Prediction with Cross-platform User Behavior Data
+fedavg	2017	Communication-Efficient Learning of Deep Networks from Decentralized Data
+dp_align	2024	Reducing Item Discrepancy via Differentially Private Robust Embedding Alignment for Privacy-Preserving Cross Domain Recommendation
+copyattack	2021	Attacking Black-box Recommendations via Copying Cross-domain User Profiles
+copyattack_plus	2023	Adversarial Attacks for Black-Box Recommender Systems via Copying Transferable Cross-Domain User Profiles
+fair_nonoverlap	2025	Leave No One Behind: Fairness-Aware Cross-Domain Recommender Systems for Non-Overlapping Users
+fair_pathology	2026	The Double-Edged Sword of Knowledge Transfer: Diagnosing and Curing Fairness Pathologies in Cross-Domain Recommendation
+# --- evaluation
+amazonkg	2024	Amazon-KG: A Knowledge Graph Enhanced Cross-Domain Recommendation Dataset
+amazon18	2019	Justifying Recommendations using Distantly-Labeled Reviews and Fine-Grained Aspects
+amazon14	2016	Ups and Downs: Modeling the Visual Evolution of Fashion Trends with One-Class Collaborative Filtering
+movielens	2015	The MovieLens Datasets: History and Context
+tenrec	2022	Tenrec: A Large-scale Multipurpose Benchmark Dataset for Recommender Systems
+kuairand	2022	KuaiRand: An Unbiased Sequential Recommendation Dataset with Randomly Exposed Videos
+amazon23	2024	Bridging Language and Items for Retrieval and Recommendation
+sampled_metrics	2020	On Sampled Metrics for Item Recommendation
+progress	2019	Are we really making much progress? A worrying analysis of recent neural recommendation approaches
+rigorous	2020	Are We Evaluating Rigorously? Benchmarking Recommendation for Reproducible Evaluation and Fair Comparison
+recbole	2021	RecBole: Towards a Unified, Comprehensive and Efficient Framework for Recommendation Algorithms
+leakage	2023	A Critical Study on Data Leakage in Recommender System Offline Evaluation
+dataproc_survey	2026	Data Processing for Offline Evaluation in Recommender Systems: a Survey
+# --- applications
+insurance_hin	2020	A Heterogeneous Information Network based Cross Domain Insurance Recommendation System for Cold Start Users
+dcdir	2020	DCDIR: A Deep Cross-Domain Recommendation System for Cold Start Users in Insurance Domain
+fashion_cd	2017	Deep Cross-Domain Fashion Recommendation
+app_crossplatform	2017	Cross-Platform App Recommendation by Jointly Modeling Ratings and Texts
+ai_assistant	2023	Knowledge Enhanced Multi-Domain Recommendations in an AI Assistant Application
+tckt	2024	TCKT: Tree-Based Cross-domain Knowledge Transfer for Next POI Cold-Start Recommendation
+dnn_ecommerce	2020	A DNN-Based Cross-Domain Recommender System for Alleviating Cold-Start Problem in E-Commerce
+collab_rec	2012	Cross-domain collaboration recommendation
+wearables	2021	A Privacy-Preserving Cross-Domain Healthcare Wearables Recommendation Algorithm Based on Domain-Dependent and Domain-Independent Feature Fusion
+# --- added by hand (authors' own work), verified on Crossref 2026-12-18
+ftlgnn	2027	Adaptive multi-depth fusion for overlapping-user cross-domain recommendation
+obalign	2026	Optimal Behavioral User Alignment for Cross-Domain Recommendation in Disjoint Domains
+patel_sncs	2025	Enhanced Cross-Domain Recommendation System Using Collaborative Filtering and Transfer Learning Methods

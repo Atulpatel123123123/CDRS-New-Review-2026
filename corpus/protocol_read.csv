@@ -1,0 +1,103 @@
+key,protocol_elements_in_the_text,company_data,shared_users_only
+abxi,Leave-one-out split|Sampled negatives in the test|Minimum-activity filter|Repeated runs or folds|Significance test|Hyper-parameter search|Link to own code,0,1
+acdn,Leave-one-out split|Sampled negatives in the test|Minimum-activity filter,0,0
+adasparse,Time-ordered split|Significance test|Hyper-parameter search|Own online A/B test,1,0
+adin,Time-ordered split|Sampled negatives in the test|Own online A/B test,1,0
+agentcfpp,Time-ordered split|Sampled negatives in the test|Repeated runs or folds|Link to own code,0,0
+ai_assistant,Time-ordered split|Hyper-parameter search,1,0
+amid,Sampled negatives in the test|Repeated runs or folds|Significance test|Link to own code|Own online A/B test|Efficiency measured,1,0
+aread,Repeated runs or folds|Significance test|Hyper-parameter search|Link to own code|Efficiency measured,0,0
+autoprompt_cdsr,Ratio split without time order|Minimum-activity filter|Significance test|Hyper-parameter search,0,0
+c2dsr,Leave-one-out split|Time-ordered split|Sampled negatives in the test|Minimum-activity filter|Link to own code|Efficiency measured,0,1
+catart,Ratio split without time order|Full ranking|Repeated runs or folds|Link to own code,1,0
+catn,Cold-start user split|Minimum-activity filter|Repeated runs or folds|Significance test|Hyper-parameter search|Link to own code|Efficiency measured,0,0
+causal_ident,Leave-one-out split|Cold-start user split|Sampled negatives in the test|Repeated runs or folds|Significance test|Hyper-parameter search,0,0
+causal_ood,Leave-one-out split|Ratio split without time order|Sampled negatives in the test|Repeated runs or folds|Link to own code,0,0
+ccdr,Time-ordered split|Significance test|Hyper-parameter search|Link to own code|Own online A/B test,1,0
+cd2cdr,Leave-one-out split|Sampled negatives in the test|Minimum-activity filter|Repeated runs or folds|Significance test|Hyper-parameter search|Efficiency measured,0,1
+cdrib,Leave-one-out split|Cold-start user split|Sampled negatives in the test|Minimum-activity filter|Repeated runs or folds|Significance test|Hyper-parameter search|Link to own code,0,0
+cdrnp,Cold-start user split|Minimum-activity filter|Repeated runs or folds|Hyper-parameter search,0,0
+cfaa,Ratio split without time order|Minimum-activity filter|Repeated runs or folds,0,0
+cgpt_prompt,Ratio split without time order|Cold-start user split|Significance test|Efficiency measured,0,1
+coast,Leave-one-out split|Sampled negatives in the test|Minimum-activity filter|Hyper-parameter search,1,0
+coherence_dis,Leave-one-out split|Sampled negatives in the test|Minimum-activity filter|Hyper-parameter search|Link to own code,0,1
+conet,Leave-one-out split|Sampled negatives in the test|Significance test|Efficiency measured,1,0
+contextual_inv,Ratio split without time order|Sampled negatives in the test|Repeated runs or folds|Significance test|Hyper-parameter search|Efficiency measured,1,0
+copyattack,Ratio split without time order|Sampled negatives in the test|Hyper-parameter search,0,0
+ctl_kdd,Repeated runs or folds|Own online A/B test,1,0
+cuttransfer,Ratio split without time order|Full ranking|Minimum-activity filter|Significance test|Hyper-parameter search|Link to own code|Efficiency measured,0,0
+dagcn,Ratio split without time order|Hyper-parameter search|Efficiency measured,0,0
+darec,Ratio split without time order|Minimum-activity filter|Hyper-parameter search,0,0
+dasl,Ratio split without time order|Repeated runs or folds|Own online A/B test,1,0
+dcdir,Cold-start user split|Sampled negatives in the test|Hyper-parameter search,1,0
+ddghm,Ratio split without time order|Minimum-activity filter|Repeated runs or folds,0,1
+ddtcdr,Ratio split without time order|Repeated runs or folds|Significance test|Hyper-parameter search,1,0
+dida,Leave-one-out split|Sampled negatives in the test|Minimum-activity filter|Repeated runs or folds|Significance test|Hyper-parameter search,0,1
+disco,Leave-one-out split|Cold-start user split|Sampled negatives in the test|Minimum-activity filter|Repeated runs or folds|Hyper-parameter search|Link to own code,0,0
+dmcdr,Cold-start user split|Repeated runs or folds|Hyper-parameter search|Efficiency measured,0,0
+dml,Ratio split without time order|Repeated runs or folds|Hyper-parameter search|Link to own code,1,0
+domain_gap,Ratio split without time order|Minimum-activity filter|Significance test|Hyper-parameter search|Link to own code|Efficiency measured,0,0
+edda,Ratio split without time order|Sampled negatives in the test|Significance test|Link to own code,0,0
+etl,Leave-one-out split|Sampled negatives in the test|Repeated runs or folds|Significance test|Hyper-parameter search|Link to own code|Efficiency measured,0,1
+fair_nonoverlap,Ratio split without time order|Time-ordered split|Full ranking|Minimum-activity filter|Significance test|Hyper-parameter search|Link to own code|Efficiency measured,0,0
+fair_pathology,Significance test|Link to own code,0,0
+feddcsr,Leave-one-out split|Time-ordered split|Sampled negatives in the test|Minimum-activity filter|Link to own code,0,0
+fedgcdr,Leave-one-out split|Sampled negatives in the test|Repeated runs or folds|Efficiency measured,0,0
+ffmsr,Leave-one-out split|Full ranking|Minimum-activity filter|Significance test|Link to own code|Efficiency measured,0,0
+gadtcdr_unified,Leave-one-out split|Sampled negatives in the test|Minimum-activity filter,0,0
+gencdr,Leave-one-out split|Significance test|Link to own code|Efficiency measured,0,0
+gmflow,Leave-one-out split|Sampled negatives in the test|Minimum-activity filter|Repeated runs or folds|Significance test|Efficiency measured,0,0
+hamur,Ratio split without time order|Significance test|Link to own code,0,0
+hierrec,Ratio split without time order|Repeated runs or folds|Significance test|Hyper-parameter search|Own online A/B test|Efficiency measured,1,0
+horizonrec,Leave-one-out split|Minimum-activity filter|Repeated runs or folds|Significance test|Hyper-parameter search|Efficiency measured,0,0
+image_fusion,Time-ordered split|Minimum-activity filter|Hyper-parameter search,0,1
+insurance_hin,Cold-start user split|Hyper-parameter search|Own online A/B test|Efficiency measured,1,0
+kanagawa,Time-ordered split|Repeated runs or folds,1,0
+llm4cdr,Sampled negatives in the test|Minimum-activity filter|Repeated runs or folds,0,1
+llm4cdsr,Leave-one-out split|Minimum-activity filter|Repeated runs or folds|Significance test|Hyper-parameter search|Link to own code|Efficiency measured,0,0
+llm4msr,Time-ordered split|Repeated runs or folds|Significance test|Link to own code|Efficiency measured,0,1
+llmrec_agnostic,Leave-one-out split|Sampled negatives in the test|Minimum-activity filter|Link to own code|Efficiency measured,0,0
+llmrecg,Leave-one-out split|Sampled negatives in the test|Minimum-activity filter|Repeated runs or folds|Significance test|Hyper-parameter search|Link to own code,0,0
+m2gnn,Time-ordered split|Link to own code|Own online A/B test,1,0
+m2m,Time-ordered split|Own online A/B test,1,0
+m3oe,Ratio split without time order|Repeated runs or folds|Significance test|Hyper-parameter search|Link to own code,0,0
+man,Hyper-parameter search|Link to own code,1,0
+mcrpl,Ratio split without time order|Full ranking|Significance test|Link to own code|Efficiency measured,0,0
+mifn,Ratio split without time order|Minimum-activity filter|Significance test|Hyper-parameter search|Link to own code,0,1
+mimnet,Cold-start user split|Repeated runs or folds|Link to own code,0,0
+minet,Time-ordered split|Minimum-activity filter|Repeated runs or folds|Significance test|Link to own code|Own online A/B test,1,0
+mlora,Ratio split without time order|Significance test|Link to own code|Own online A/B test,1,0
+partial_align,Leave-one-out split|Time-ordered split|Full ranking|Minimum-activity filter|Significance test|Hyper-parameter search|Link to own code,0,1
+pcrec,Ratio split without time order|Minimum-activity filter,0,0
+pepnet,Time-ordered split|Minimum-activity filter|Repeated runs or folds|Significance test|Hyper-parameter search|Own online A/B test,1,0
+peterrec,Ratio split without time order|Sampled negatives in the test|Link to own code|Efficiency measured,1,0
+pfcr,Leave-one-out split|Significance test|Hyper-parameter search|Link to own code,0,0
+ppgencdr,Minimum-activity filter|Significance test|Hyper-parameter search,0,0
+preprec,Leave-one-out split|Sampled negatives in the test|Repeated runs or folds|Hyper-parameter search|Link to own code|Efficiency measured,0,0
+pricdr,Leave-one-out split|Sampled negatives in the test|Minimum-activity filter,0,1
+psjnet,Ratio split without time order|Full ranking|Minimum-activity filter|Significance test|Hyper-parameter search,0,0
+ptupcdr,Cold-start user split|Minimum-activity filter|Repeated runs or folds|Significance test|Hyper-parameter search|Link to own code,0,0
+recformer,Leave-one-out split|Full ranking,0,0
+recgpt,Significance test|Link to own code,1,0
+recguru,Leave-one-out split|Sampled negatives in the test,1,0
+recsysdan,Ratio split without time order|Hyper-parameter search|Efficiency measured,0,0
+revisit_sa,Repeated runs or folds|Link to own code,1,0
+rl_sa,Leave-one-out split|Minimum-activity filter|Significance test|Efficiency measured,0,0
+sassnet,Time-ordered split|Own online A/B test,1,0
+scenariowise,Ratio split without time order|Time-ordered split|Minimum-activity filter|Repeated runs or folds|Significance test|Link to own code|Efficiency measured,1,0
+selective_tl,Hyper-parameter search,0,0
+semi,Ratio split without time order|Minimum-activity filter|Hyper-parameter search,0,0
+silkroad,Time-ordered split|Minimum-activity filter|Repeated runs or folds|Significance test|Hyper-parameter search,0,0
+star,Time-ordered split|Own online A/B test,1,0
+sup_disent,Ratio split without time order|Repeated runs or folds|Significance test|Hyper-parameter search|Link to own code|Efficiency measured,0,1
+syncrec,Leave-one-out split|Sampled negatives in the test|Link to own code|Own online A/B test,1,0
+tiger_sa,Leave-one-out split|Full ranking|Minimum-activity filter|Significance test|Hyper-parameter search|Efficiency measured,0,1
+tmcdr,Cold-start user split|Minimum-activity filter|Repeated runs or folds|Significance test|Hyper-parameter search,0,0
+tmh,Leave-one-out split|Sampled negatives in the test,1,0
+tricdr,Leave-one-out split|Sampled negatives in the test|Repeated runs or folds|Significance test|Hyper-parameter search,0,1
+unictr,Ratio split without time order|Significance test|Link to own code|Efficiency measured,1,0
+unisrec,Leave-one-out split|Full ranking|Minimum-activity filter|Significance test|Hyper-parameter search|Link to own code,0,0
+vdea,Ratio split without time order|Minimum-activity filter|Repeated runs or folds,0,0
+vqrec,Leave-one-out split|Full ranking|Minimum-activity filter|Hyper-parameter search|Link to own code,0,0
+weaverec,Leave-one-out split|Sampled negatives in the test|Minimum-activity filter|Significance test|Link to own code,0,0
+xmarket,Leave-one-out split|Sampled negatives in the test|Significance test,0,0

@@ -1,0 +1,589 @@
+{
+ "openalex_q01": {
+  "status": "ok",
+  "query": "title_and_abstract.search:\"cross-domain recommendation\",publication_year:2008-2026",
+  "reported_total": 941,
+  "source": "openalex",
+  "qid": "q01",
+  "phrases": [
+   "cross-domain recommendation"
+  ],
+  "retrieved": "2026-12-18T05:45:17Z",
+  "n": 941
+ },
+ "openalex_q02": {
+  "status": "ok",
+  "query": "title_and_abstract.search:\"cross-domain recommender\",publication_year:2008-2026",
+  "reported_total": 185,
+  "source": "openalex",
+  "qid": "q02",
+  "phrases": [
+   "cross-domain recommender"
+  ],
+  "retrieved": "2026-12-18T05:38:42Z",
+  "n": 185
+ },
+ "openalex_q03": {
+  "status": "ok",
+  "query": "title_and_abstract.search:\"cross-domain collaborative filtering\",publication_year:2008-2026",
+  "reported_total": 88,
+  "source": "openalex",
+  "qid": "q03",
+  "phrases": [
+   "cross-domain collaborative filtering"
+  ],
+  "retrieved": "2026-12-18T05:38:46Z",
+  "n": 88
+ },
+ "openalex_q04": {
+  "status": "ok",
+  "query": "title_and_abstract.search:\"cross-domain sequential recommendation\",publication_year:2008-2026",
+  "reported_total": 138,
+  "source": "openalex",
+  "qid": "q04",
+  "phrases": [
+   "cross-domain sequential recommendation"
+  ],
+  "retrieved": "2026-12-18T05:38:49Z",
+  "n": 138
+ },
+ "openalex_q05": {
+  "status": "ok",
+  "query": "title_and_abstract.search:\"multi-domain recommendation\",publication_year:2008-2026",
+  "reported_total": 83,
+  "source": "openalex",
+  "qid": "q05",
+  "phrases": [
+   "multi-domain recommendation"
+  ],
+  "retrieved": "2026-12-18T05:38:52Z",
+  "n": 83
+ },
+ "openalex_q06": {
+  "status": "ok",
+  "query": "title_and_abstract.search:\"cross-domain CTR prediction\",publication_year:2008-2026",
+  "reported_total": 11,
+  "source": "openalex",
+  "qid": "q06",
+  "phrases": [
+   "cross-domain CTR prediction"
+  ],
+  "retrieved": "2026-12-18T05:38:54Z",
+  "n": 11
+ },
+ "openalex_q07": {
+  "status": "ok",
+  "query": "title_and_abstract.search:\"cross-domain click-through rate\",publication_year:2008-2026",
+  "reported_total": 10,
+  "source": "openalex",
+  "qid": "q07",
+  "phrases": [
+   "cross-domain click-through rate"
+  ],
+  "retrieved": "2026-12-18T05:38:57Z",
+  "n": 10
+ },
+ "openalex_q08": {
+  "status": "ok",
+  "query": "title_and_abstract.search:\"cross-market recommendation\",publication_year:2008-2026",
+  "reported_total": 19,
+  "source": "openalex",
+  "qid": "q08",
+  "phrases": [
+   "cross-market recommendation"
+  ],
+  "retrieved": "2026-12-18T05:39:00Z",
+  "n": 19
+ },
+ "openalex_q09": {
+  "status": "ok",
+  "query": "title_and_abstract.search:\"multi-scenario recommendation\",publication_year:2008-2026",
+  "reported_total": 38,
+  "source": "openalex",
+  "qid": "q09",
+  "phrases": [
+   "multi-scenario recommendation"
+  ],
+  "retrieved": "2026-12-18T05:39:03Z",
+  "n": 38
+ },
+ "openalex_q10": {
+  "status": "ok",
+  "query": "title_and_abstract.search:\"dual-target cross-domain\",publication_year:2008-2026",
+  "reported_total": 32,
+  "source": "openalex",
+  "qid": "q10",
+  "phrases": [
+   "dual-target cross-domain"
+  ],
+  "retrieved": "2026-12-18T05:39:06Z",
+  "n": 32
+ },
+ "openalex_q11": {
+  "status": "ok",
+  "query": "title_and_abstract.search:\"transfer learning\" AND \"collaborative filtering\",publication_year:2008-2026",
+  "reported_total": 135,
+  "source": "openalex",
+  "qid": "q11",
+  "phrases": [
+   "transfer learning",
+   "collaborative filtering"
+  ],
+  "retrieved": "2026-12-18T05:39:11Z",
+  "n": 135
+ },
+ "openalex_q12": {
+  "status": "ok",
+  "query": "title_and_abstract.search:\"cross-domain\" AND \"cold-start recommendation\",publication_year:2008-2026",
+  "reported_total": 45,
+  "source": "openalex",
+  "qid": "q12",
+  "phrases": [
+   "cross-domain",
+   "cold-start recommendation"
+  ],
+  "retrieved": "2026-12-18T05:39:14Z",
+  "n": 45
+ },
+ "arxiv_q01": {
+  "status": "ok",
+  "query": "(ti:\"cross-domain recommendation\" OR abs:\"cross-domain recommendation\")",
+  "reported_total": 175,
+  "source": "arxiv",
+  "qid": "q01",
+  "phrases": [
+   "cross-domain recommendation"
+  ],
+  "retrieved": "2026-12-18T05:39:17Z",
+  "n": 175
+ },
+ "arxiv_q02": {
+  "status": "ok",
+  "query": "(ti:\"cross-domain recommender\" OR abs:\"cross-domain recommender\")",
+  "reported_total": 175,
+  "source": "arxiv",
+  "qid": "q02",
+  "phrases": [
+   "cross-domain recommender"
+  ],
+  "retrieved": "2026-12-18T05:39:19Z",
+  "n": 175
+ },
+ "arxiv_q03": {
+  "status": "ok",
+  "query": "(ti:\"cross-domain collaborative filtering\" OR abs:\"cross-domain collaborative filtering\")",
+  "reported_total": 11,
+  "source": "arxiv",
+  "qid": "q03",
+  "phrases": [
+   "cross-domain collaborative filtering"
+  ],
+  "retrieved": "2026-12-18T05:39:21Z",
+  "n": 11
+ },
+ "arxiv_q04": {
+  "status": "ok",
+  "query": "(ti:\"cross-domain sequential recommendation\" OR abs:\"cross-domain sequential recommendation\")",
+  "reported_total": 54,
+  "source": "arxiv",
+  "qid": "q04",
+  "phrases": [
+   "cross-domain sequential recommendation"
+  ],
+  "retrieved": "2026-12-18T05:39:23Z",
+  "n": 54
+ },
+ "arxiv_q05": {
+  "status": "ok",
+  "query": "(ti:\"multi-domain recommendation\" OR abs:\"multi-domain recommendation\")",
+  "reported_total": 34,
+  "source": "arxiv",
+  "qid": "q05",
+  "phrases": [
+   "multi-domain recommendation"
+  ],
+  "retrieved": "2026-12-18T05:39:25Z",
+  "n": 34
+ },
+ "arxiv_q06": {
+  "status": "ok",
+  "query": "(ti:\"cross-domain CTR prediction\" OR abs:\"cross-domain CTR prediction\")",
+  "reported_total": 7,
+  "source": "arxiv",
+  "qid": "q06",
+  "phrases": [
+   "cross-domain CTR prediction"
+  ],
+  "retrieved": "2026-12-18T05:39:27Z",
+  "n": 7
+ },
+ "arxiv_q07": {
+  "status": "ok",
+  "query": "(ti:\"cross-domain click-through rate\" OR abs:\"cross-domain click-through rate\")",
+  "reported_total": 7,
+  "source": "arxiv",
+  "qid": "q07",
+  "phrases": [
+   "cross-domain click-through rate"
+  ],
+  "retrieved": "2026-12-18T05:39:28Z",
+  "n": 7
+ },
+ "arxiv_q08": {
+  "status": "ok",
+  "query": "(ti:\"cross-market recommendation\" OR abs:\"cross-market recommendation\")",
+  "reported_total": 8,
+  "source": "arxiv",
+  "qid": "q08",
+  "phrases": [
+   "cross-market recommendation"
+  ],
+  "retrieved": "2026-12-18T05:39:30Z",
+  "n": 8
+ },
+ "arxiv_q09": {
+  "status": "ok",
+  "query": "(ti:\"multi-scenario recommendation\" OR abs:\"multi-scenario recommendation\")",
+  "reported_total": 15,
+  "source": "arxiv",
+  "qid": "q09",
+  "phrases": [
+   "multi-scenario recommendation"
+  ],
+  "retrieved": "2026-12-18T05:39:32Z",
+  "n": 15
+ },
+ "arxiv_q10": {
+  "status": "ok",
+  "query": "(ti:\"dual-target cross-domain\" OR abs:\"dual-target cross-domain\")",
+  "reported_total": 3,
+  "source": "arxiv",
+  "qid": "q10",
+  "phrases": [
+   "dual-target cross-domain"
+  ],
+  "retrieved": "2026-12-18T05:39:33Z",
+  "n": 3
+ },
+ "arxiv_q11": {
+  "status": "ok",
+  "query": "(ti:\"transfer learning\" OR abs:\"transfer learning\") AND (ti:\"collaborative filtering\" OR abs:\"collaborative filtering\")",
+  "reported_total": 7,
+  "source": "arxiv",
+  "qid": "q11",
+  "phrases": [
+   "transfer learning",
+   "collaborative filtering"
+  ],
+  "retrieved": "2026-12-18T05:39:34Z",
+  "n": 7
+ },
+ "arxiv_q12": {
+  "status": "ok",
+  "query": "(ti:\"cross-domain\" OR abs:\"cross-domain\") AND (ti:\"cold-start recommendation\" OR abs:\"cold-start recommendation\")",
+  "reported_total": 11,
+  "source": "arxiv",
+  "qid": "q12",
+  "phrases": [
+   "cross-domain",
+   "cold-start recommendation"
+  ],
+  "retrieved": "2026-12-18T05:39:36Z",
+  "n": 11
+ },
+ "crossref_q01": {
+  "status": "ok",
+  "query": "query.bibliographic=cross-domain recommendation (top 2000 by relevance, title-filtered)",
+  "reported_total": 861999,
+  "screened_top_n": 2000,
+  "source": "crossref",
+  "qid": "q01",
+  "phrases": [
+   "cross-domain recommendation"
+  ],
+  "retrieved": "2026-12-18T05:46:50Z",
+  "n": 674
+ },
+ "crossref_q02": {
+  "status": "ok",
+  "query": "query.bibliographic=cross-domain recommender (top 2000 by relevance, title-filtered)",
+  "reported_total": 825177,
+  "screened_top_n": 2000,
+  "source": "crossref",
+  "qid": "q02",
+  "phrases": [
+   "cross-domain recommender"
+  ],
+  "retrieved": "2026-12-18T05:47:05Z",
+  "n": 197
+ },
+ "crossref_q03": {
+  "status": "ok",
+  "query": "query.bibliographic=cross-domain collaborative filtering (top 2000 by relevance, title-filtered)",
+  "reported_total": 993808,
+  "screened_top_n": 2000,
+  "source": "crossref",
+  "qid": "q03",
+  "phrases": [
+   "cross-domain collaborative filtering"
+  ],
+  "retrieved": "2026-12-18T05:47:21Z",
+  "n": 68
+ },
+ "crossref_q04": {
+  "status": "ok",
+  "query": "query.bibliographic=cross-domain sequential recommendation (top 2000 by relevance, title-filtered)",
+  "reported_total": 932879,
+  "screened_top_n": 2000,
+  "source": "crossref",
+  "qid": "q04",
+  "phrases": [
+   "cross-domain sequential recommendation"
+  ],
+  "retrieved": "2026-12-18T05:47:36Z",
+  "n": 652
+ },
+ "crossref_q05": {
+  "status": "ok",
+  "query": "query.bibliographic=multi-domain recommendation (top 2000 by relevance, title-filtered)",
+  "reported_total": 1249488,
+  "screened_top_n": 2000,
+  "source": "crossref",
+  "qid": "q05",
+  "phrases": [
+   "multi-domain recommendation"
+  ],
+  "retrieved": "2026-12-18T05:47:51Z",
+  "n": 452
+ },
+ "crossref_q06": {
+  "status": "ok",
+  "query": "query.bibliographic=cross-domain CTR prediction (top 2000 by relevance, title-filtered)",
+  "reported_total": 1350980,
+  "screened_top_n": 2000,
+  "source": "crossref",
+  "qid": "q06",
+  "phrases": [
+   "cross-domain CTR prediction"
+  ],
+  "retrieved": "2026-12-18T05:48:07Z",
+  "n": 90
+ },
+ "crossref_q07": {
+  "status": "ok",
+  "query": "query.bibliographic=cross-domain click-through rate (top 2000 by relevance, title-filtered)",
+  "reported_total": 2249888,
+  "screened_top_n": 2000,
+  "source": "crossref",
+  "qid": "q07",
+  "phrases": [
+   "cross-domain click-through rate"
+  ],
+  "retrieved": "2026-12-18T05:48:22Z",
+  "n": 81
+ },
+ "crossref_q08": {
+  "status": "ok",
+  "query": "query.bibliographic=cross-market recommendation (top 2000 by relevance, title-filtered)",
+  "reported_total": 923703,
+  "screened_top_n": 2974,
+  "source": "crossref",
+  "qid": "q08",
+  "phrases": [
+   "cross-market recommendation"
+  ],
+  "retrieved": "2026-12-18T05:48:46Z",
+  "n": 639
+ },
+ "crossref_q09": {
+  "status": "ok",
+  "query": "query.bibliographic=multi-scenario recommendation (top 2000 by relevance, title-filtered)",
+  "reported_total": 1095581,
+  "screened_top_n": 2000,
+  "source": "crossref",
+  "qid": "q09",
+  "phrases": [
+   "multi-scenario recommendation"
+  ],
+  "retrieved": "2026-12-18T05:49:01Z",
+  "n": 50
+ },
+ "crossref_q10": {
+  "status": "ok",
+  "query": "query.bibliographic=dual-target cross-domain (top 2000 by relevance, title-filtered)",
+  "reported_total": 1380238,
+  "screened_top_n": 2000,
+  "source": "crossref",
+  "qid": "q10",
+  "phrases": [
+   "dual-target cross-domain"
+  ],
+  "retrieved": "2026-12-18T05:49:16Z",
+  "n": 105
+ },
+ "crossref_q11": {
+  "status": "ok",
+  "query": "query.bibliographic=transfer learning collaborative filtering (top 2000 by relevance, title-filtered)",
+  "reported_total": 2484328,
+  "screened_top_n": 2000,
+  "source": "crossref",
+  "qid": "q11",
+  "phrases": [
+   "transfer learning",
+   "collaborative filtering"
+  ],
+  "retrieved": "2026-12-18T05:49:31Z",
+  "n": 35
+ },
+ "crossref_q12": {
+  "status": "ok",
+  "query": "query.bibliographic=cross-domain cold-start recommendation (top 2000 by relevance, title-filtered)",
+  "reported_total": 1039558,
+  "screened_top_n": 2000,
+  "source": "crossref",
+  "qid": "q12",
+  "phrases": [
+   "cross-domain",
+   "cold-start recommendation"
+  ],
+  "retrieved": "2026-12-18T05:49:44Z",
+  "n": 630
+ },
+ "s2_q01": {
+  "status": "ok",
+  "query": "\"cross-domain recommendation\"",
+  "reported_total": 854,
+  "source": "s2",
+  "qid": "q01",
+  "phrases": [
+   "cross-domain recommendation"
+  ],
+  "retrieved": "2026-12-18T05:40:37Z",
+  "n": 854
+ },
+ "s2_q02": {
+  "status": "ok",
+  "query": "\"cross-domain recommender\"",
+  "reported_total": 174,
+  "source": "s2",
+  "qid": "q02",
+  "phrases": [
+   "cross-domain recommender"
+  ],
+  "retrieved": "2026-12-18T05:40:40Z",
+  "n": 174
+ },
+ "s2_q03": {
+  "status": "ok",
+  "query": "\"cross-domain collaborative filtering\"",
+  "reported_total": 90,
+  "source": "s2",
+  "qid": "q03",
+  "phrases": [
+   "cross-domain collaborative filtering"
+  ],
+  "retrieved": "2026-12-18T05:40:48Z",
+  "n": 90
+ },
+ "s2_q04": {
+  "status": "ok",
+  "query": "\"cross-domain sequential recommendation\"",
+  "reported_total": 132,
+  "source": "s2",
+  "qid": "q04",
+  "phrases": [
+   "cross-domain sequential recommendation"
+  ],
+  "retrieved": "2026-12-18T05:40:50Z",
+  "n": 132
+ },
+ "s2_q05": {
+  "status": "ok",
+  "query": "\"multi-domain recommendation\"",
+  "reported_total": 81,
+  "source": "s2",
+  "qid": "q05",
+  "phrases": [
+   "multi-domain recommendation"
+  ],
+  "retrieved": "2026-12-18T05:40:53Z",
+  "n": 81
+ },
+ "s2_q06": {
+  "status": "ok",
+  "query": "\"cross-domain CTR prediction\"",
+  "reported_total": 11,
+  "source": "s2",
+  "qid": "q06",
+  "phrases": [
+   "cross-domain CTR prediction"
+  ],
+  "retrieved": "2026-12-18T05:40:54Z",
+  "n": 11
+ },
+ "s2_q07": {
+  "status": "ok",
+  "query": "\"cross-domain click-through rate\"",
+  "reported_total": 8,
+  "source": "s2",
+  "qid": "q07",
+  "phrases": [
+   "cross-domain click-through rate"
+  ],
+  "retrieved": "2026-12-18T05:40:56Z",
+  "n": 8
+ },
+ "openalex_q13": {
+  "status": "ok",
+  "query": "title_and_abstract.search:\"cross-domain\" AND \"recommendation\",publication_year:2008-2026",
+  "reported_total": 2231,
+  "source": "openalex",
+  "qid": "q13",
+  "phrases": [
+   "cross-domain",
+   "recommendation"
+  ],
+  "retrieved": "2026-12-18T05:46:02Z",
+  "n": 2231
+ },
+ "s2_q13": {
+  "status": "ok",
+  "query": "\"cross-domain\" + \"recommendation\"",
+  "reported_total": 1815,
+  "source": "s2",
+  "qid": "q13",
+  "phrases": [
+   "cross-domain",
+   "recommendation"
+  ],
+  "retrieved": "2026-12-18T05:46:25Z",
+  "n": 1815
+ },
+ "arxiv_q13": {
+  "status": "ok",
+  "query": "(ti:\"cross-domain\" OR abs:\"cross-domain\") AND (ti:\"recommendation\" OR abs:\"recommendation\")",
+  "reported_total": 371,
+  "source": "arxiv",
+  "qid": "q13",
+  "phrases": [
+   "cross-domain",
+   "recommendation"
+  ],
+  "retrieved": "2026-12-18T05:46:33Z",
+  "n": 371
+ },
+ "crossref_q13": {
+  "status": "ok",
+  "query": "query.bibliographic=cross-domain recommendation (top 2000 by relevance, title-filtered)",
+  "reported_total": 861999,
+  "screened_top_n": 2000,
+  "source": "crossref",
+  "qid": "q13",
+  "phrases": [
+   "cross-domain",
+   "recommendation"
+  ],
+  "retrieved": "2026-12-18T05:49:58Z",
+  "n": 674
+ }
+}
