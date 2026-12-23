@@ -12,15 +12,16 @@ CM = 40.0
 FONT = "Helvetica"
 FS, NS = 10, 9.9          # body and note font sizes (draw.io units; 9.9 units = 7 pt in print)
 
+# All colours are taken from the palettes published at simplifiedsciencepublishing.com
 C = {  # colour legend shared by all diagrams
-    "src": ("#0072B2", "#EAF3F8"), "tgt": ("#D55E00", "#FBEFEA"), "shr": ("#009E73", "#EAF4F0"),
-    "obj": ("#7B4EA3", "#F4F0F8"), "neu": ("#667085", "#F4F6F8"),
+    "src": ("#1A80BB", "#CDE1EC"), "tgt": ("#EA801C", "#F6D6C2"), "shr": ("#298C8C", "#9FC8C8"),
+    "obj": ("#7E4794", "#FFFFFF"), "neu": ("#707070", "#EDEDED"),
 }
-ITEM = {"src": "#BFDCEC", "tgt": "#F4D7BF", "shr": "#B3E2D5"}
-DARK = {"src": "#0072B2", "tgt": "#B34F00", "shr": "#006F51", "obj": "#7B4EA3", "neu": "#475467"}
-INK = "#172B4D"             # text
-PANEL = "#B8C2CC"           # panel borders
-NOTE = "#475467"
+ITEM = {"src": "#8CC5E3", "tgt": "#F0B077", "shr": "#54A1A1"}
+DARK = {"src": "#2066A8", "tgt": "#9D2C00", "shr": "#1F6F6F", "obj": "#7E4794", "neu": "#595959"}
+INK = "#262626"             # text
+PANEL = "#B8B8B8"           # panel borders
+NOTE = "#595959"
 
 _SIDES = {"N": (0.5, 0), "S": (0.5, 1), "E": (1, 0.5), "W": (0, 0.5),
           "NE": (1, 0), "NW": (0, 0), "SE": (1, 1), "SW": (0, 1), "C": (0.5, 0.5)}
@@ -129,7 +130,7 @@ class Diagram:
     # ------------------------------------------------------------------ edges
     def _estyle(self, kind, both, arrow, dashed, sw, curved):
         col = {"arr": C["neu"][0], "sarr": C["src"][0], "tarr": C["tgt"][0], "garr": C["shr"][0],
-               "darr": C["obj"][0], "src": C["src"][0], "tgt": C["tgt"][0], "neu": "#98A2B3",
+               "darr": C["obj"][0], "src": C["src"][0], "tgt": C["tgt"][0], "neu": "#999999",
                "shr": C["shr"][0]}[kind]
         dashed = (kind == "darr") if dashed is None else dashed
         sw = sw or (1.2 if kind == "garr" else 1.0)

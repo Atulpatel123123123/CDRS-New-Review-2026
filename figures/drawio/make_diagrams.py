@@ -47,8 +47,8 @@ def it(s, sup="", sub=""):
 # ====================================================================== Fig. 1
 def fig01():
     d = Diagram("Fig. 1 motivation")
-    S = d.frame(-2.25, -1.5, 2.25, 1.5, color="#5A9FCC")
-    T = d.frame(7.35, -1.5, 11.85, 1.5, color="#E3925A")
+    S = d.frame(-2.25, -1.5, 2.25, 1.5, color="#3594CC")
+    T = d.frame(7.35, -1.5, 11.85, 1.5, color="#F0B077")
     d.title(0, 1.75, "Source domain (films): rich history", color=DARK["src"])
     d.title(9.6, 1.75, "Target domain (books): little or no history", color=DARK["tgt"])
     us = d.user(-1.5, 0)
@@ -61,7 +61,7 @@ def fig01():
     for y in (0.9, 0.3, -0.3, -0.9):
         t = d.item(10.1, y, "tgt")
         d.edge(ut, t, "tgt", arrow=False, dashed=True)
-        d.text(8.1 + 0.55 * 2.0, 0.55 * y, "?", color="#333333", bg=True)
+        d.text(8.1 + 0.55 * 2.0, 0.55 * y, "?", color="#262626", bg=True)
     d.text(10.4, 0, "which items<br>to rank first?", anchor="W")
     B = d.box(4.8, 0.35, f"{b('Bridge')}<br>shared users or items,<br>content, learned alignment", "shr", w=3.0, h=1.5)
     d.line((2.25, 0.35), d.anchor(B, "W"), "garr")
@@ -234,7 +234,7 @@ def fig06():
         d.edge(u, d.item(4.9, y, "src"), "src", arrow=False)
     d.user(6.5, -2.23, dashed=True)
     d.item(7.1, -1.93, "tgt"); d.item(7.1, -2.53, "tgt")
-    d.text(6.8, -2.23, "?", color="#333333")
+    d.text(6.8, -2.23, "?", color="#262626")
     d.edge(s, t, "garr")
     d.text(5.7, -3.08, f"no target history for {it('u')}")
     d.title(5.7, -3.52, "(e) Cold-start user")
@@ -324,7 +324,7 @@ def fig08():
         mids.append((br, cy))
         y -= h + GAP
     total = -y - GAP
-    root = d.box(root_x, -total / 2, "Cross-domain recommendation", "neu", w=0.7, h=total, bold=True, fill="#E4E8EE",
+    root = d.box(root_x, -total / 2, "Cross-domain recommendation", "neu", w=0.7, h=total, bold=True, fill="#D4D4D4",
                  extra="horizontal=0;", fixed=True)
     for br, cy in mids:
         d.edge(root, br, "neu", arrow=False, exit=(1, -cy / total), entry="W")
@@ -337,7 +337,7 @@ def fig10():
 
     def mat(x, y, t, kind, w=0.9, h=0.9, fs=10):
         return d.box(x, y, t, kind, w=w, h=h, fs=fs, rounded=False, dashed=False,
-                     fill={"src": "#EAF3F8", "tgt": "#FBEFEA", "shr": "#D5EBE3"}[kind])
+                     fill={"src": "#CDE1EC", "tgt": "#F6D6C2", "shr": "#9FC8C8"}[kind])
 
     # (a)
     mat(0, 1.0, v("R", "S"), "src"); mat(0, -1.0, v("R", "T"), "tgt")
@@ -501,7 +501,7 @@ def fig14():
           d.box(o, -0.4, v("W", "3", "spec"), "tgt", w=1.5)]
     for dd, (mx, my) in zip(ds, ((o - 1.15, 2.2), (o + 1.15, 2.2), (o, 0.33))):
         d.edge(c, dd, "garr", both=True)
-        d.text(mx, my, "⊙", fs=9, color="#333333", bg=True)
+        d.text(mx, my, "⊙", fs=9, color="#262626", bg=True)
     d.text(o - 2.2, 3.45, "scenario 1"); d.text(o + 2.2, 3.45, "scenario 2"); d.text(o + 0.9, -0.4, "scenario 3", anchor="W")
     d.text(o + 2.85, 1.2, f"{v('W', 'd')} = {v('W', 'sh')} ⊙ {v('W', 'd', 'spec')}<br>each sample updates<br>the centre and its own<br>"
                           "branch; normalisation<br>statistics per scenario", w=3.4)
@@ -554,7 +554,7 @@ def fig16():
     d.title(0, -1.8, "(a) User-level federation")
     o = 8.8
     srv = d.box(o, 2.15, "coordinator (or peer-to-peer)", "neu", w=2.9)
-    d.frame(o - 3.55, -0.9, o - 0.65, 1.1, color="#5A9FCC"); d.frame(o + 0.65, -0.9, o + 3.55, 1.1, color="#E3925A")
+    d.frame(o - 3.55, -0.9, o - 0.65, 1.1, color="#3594CC"); d.frame(o + 0.65, -0.9, o + 3.55, 1.1, color="#F0B077")
     d.text(o - 3.45, 0.82, "organisation A", anchor="W", color=DARK["src"])
     d.text(o + 3.45, 0.82, "organisation B", anchor="E", color=DARK["tgt"])
     d.box(o - 2.8, 0.25, f"specific<br>{v('z', 'A')}", "src", w=1.15)

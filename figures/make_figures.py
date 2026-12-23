@@ -17,7 +17,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
-from matplotlib.colors import LinearSegmentedColormap
+from matplotlib.colors import BoundaryNorm, ListedColormap
 
 ROOT = Path(__file__).resolve().parent.parent
 CORP = ROOT / "corpus"
@@ -25,19 +25,21 @@ OUT = Path(__file__).resolve().parent
 csv.field_size_limit(10**9)
 plt.rcParams.update({"font.size": 8, "font.family": "Arial", "axes.spines.top": False,
                      "axes.spines.right": False, "pdf.fonttype": 42, "axes.linewidth": 0.6,
-                     **{k: "#172B4D" for k in ("text.color", "axes.labelcolor", "axes.edgecolor", "xtick.color", "ytick.color")}})
-BLUES = LinearSegmentedColormap.from_list("blues", ["#FFFFFF", "#D5E8F1", "#83B8D2", "#4C91B8", "#176B9A", "#084B75"])
+                     **{k: "#262626" for k in ("text.color", "axes.labelcolor", "axes.edgecolor", "xtick.color", "ytick.color")}})
+# All colours are taken from the palettes published at simplifiedsciencepublishing.com;
+# the heat map uses steps, so that no blended shades appear.
+BLUES = ListedColormap(["#FFFFFF", "#CDE1EC", "#8EC1DA", "#3594CC", "#2066A8"])
 
 BRANCHES = [  # branch, label, colour (hues of Figs. 8 and 9)
-    ("classical", "Classical transfer", "#98A2B3"),
-    ("deep", "Deep mechanisms", "#0072B2"),
-    ("scenario", "Scenario-driven", "#D55E00"),
-    ("llm", "Pre-trained, language models", "#009E73"),
-    ("trust", "Trustworthy CDR", "#7B4EA3"),
+    ("classical", "Classical transfer", "#B8B8B8"),
+    ("deep", "Deep mechanisms", "#1A80BB"),
+    ("scenario", "Scenario-driven", "#EA801C"),
+    ("llm", "Pre-trained, language models", "#298C8C"),
+    ("trust", "Trustworthy CDR", "#7E4794"),
 ]
 SCEN = [("cold_start", "Cold start"), ("multi_domain", "Multi-domain or\nmulti-target"), ("sequential", "Sequential"),
         ("dual_target", "Dual-target"), ("non_overlap", "Non-overlapping"), ("ctr", "CTR prediction")]
-ERAS = [("2007\u20132019", 2007, 2019, "#6FB1DA"), ("2020\u20132022", 2020, 2022, "#1F78B4"), ("2023\u20132026", 2023, 2026, "#0B3A5B")]
+ERAS = [("2007\u20132019", 2007, 2019, "#8CC5E3"), ("2020\u20132022", 2020, 2022, "#3594CC"), ("2023\u20132026", 2023, 2026, "#2066A8")]
 FS = 7.1            # smallest text, in points at the printed size
 
 
@@ -67,7 +69,7 @@ def fig04() -> None:
     ven = Counter(r["venue_short"] for r in rows)
     ven.pop("Other", None)
     top = ven.most_common(10)[::-1]
-    ax.barh([k for k, _ in top], [v for _, v in top], color="#0072B2", height=0.66)
+    ax.barh([k for k, _ in top], [v for _, v in top], color="#1A80BB", height=0.66)
     for i, (_, v) in enumerate(top):
         ax.text(v + 0.5, i, str(v), va="center", fontsize=FS)
     ax.set_xlabel("Reviewed studies")
@@ -106,7 +108,9 @@ def fig17() -> None:
     M = np.array([[A["dataset_metric_cooccurrence"].get(f"{d}||{m}", 0) for m in ms] for d in ds])
 
     fig, (a1, a2) = plt.subplots(1, 2, figsize=(7.5, 2.55), gridspec_kw={"width_ratios": [1.12, 1], "wspace": 0.8})
-    im = a1.imshow(M, cmap=BLUES, aspect="auto")
+    top = M.max()
+    steps = [0, 1, round(top * 0.15), round(top * 0.35), round(top * 0.6), top + 1]
+    a1.imshow(M, cmap=BLUES, norm=BoundaryNorm(steps, BLUES.N), aspect="auto", interpolation="nearest")
     a1.set_xticks(range(len(ms)))
     a1.set_xticklabels([short.get(m, m) for m in ms], rotation=35, ha="right", rotation_mode="anchor", fontsize=FS)
     a1.tick_params(length=0)
@@ -116,7 +120,7 @@ def fig17() -> None:
         for j in range(len(ms)):
             if M[i, j]:
                 a1.text(j, i, str(M[i, j]), ha="center", va="center", fontsize=FS,
-                        color="white" if M[i, j] > M.max() * 0.55 else "#172B4D")
+                        color="white" if M[i, j] >= steps[4] else "#262626")
     for s in a1.spines.values():
         s.set_visible(False)
     a1.set_title(f"(a) Papers per data-set family and metric (n = {n})", loc="left", fontsize=8.5)
@@ -124,9 +128,9 @@ def fig17() -> None:
     names = {"Single-domain model": "Single-domain model named", "Shared users only": "Shared users only kept"}
     transfer = {names.get(k, k): v for k, v in A["transfer"].items()}
     pr = sorted({**A["protocol"], **transfer}.items(), key=lambda kv: kv[1])
-    a2.barh([k for k, _ in pr], [100 * v / n for _, v in pr], color=["#D55E00" if k in transfer else "#0072B2" for k, _ in pr], height=0.7)
-    a2.legend(handles=[plt.Rectangle((0, 0), 1, 1, color="#D55E00", label="specific to transfer"),
-                       plt.Rectangle((0, 0), 1, 1, color="#0072B2", label="general")],
+    a2.barh([k for k, _ in pr], [100 * v / n for _, v in pr], color=["#EA801C" if k in transfer else "#1A80BB" for k, _ in pr], height=0.7)
+    a2.legend(handles=[plt.Rectangle((0, 0), 1, 1, color="#EA801C", label="specific to transfer"),
+                       plt.Rectangle((0, 0), 1, 1, color="#1A80BB", label="general")],
               fontsize=FS, frameon=False, loc="lower right", handlelength=1.0, handleheight=0.8, borderaxespad=0.1)
     for i, (_, v) in enumerate(pr):
         a2.text(100 * v / n + 1, i, f"{100 * v / n:.0f}%", va="center", fontsize=FS)
