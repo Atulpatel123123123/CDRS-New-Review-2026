@@ -13,12 +13,10 @@ FONT = "Helvetica"
 FS, NS = 10, 9.9          # body and note font sizes (draw.io units; 9.9 units = 7 pt in print)
 
 # All colours are taken from the palettes published at simplifiedsciencepublishing.com
-C = {  # colour legend shared by all diagrams
-    "src": ("#1A80BB", "#CDE1EC"), "tgt": ("#EA801C", "#F6D6C2"), "shr": ("#298C8C", "#9FC8C8"),
-    "obj": ("#7E4794", "#FFFFFF"), "neu": ("#707070", "#EDEDED"),
-}
-ITEM = {"src": "#8CC5E3", "tgt": "#F0B077", "shr": "#54A1A1"}
-DARK = {"src": "#2066A8", "tgt": "#9D2C00", "shr": "#1F6F6F", "obj": "#7E4794", "neu": "#595959"}
+C = {'src': ('#082A54', '#082A54'), 'tgt': ('#AE282C', '#AE282C'), 'shr': ('#1F6F6F', '#1F6F6F'), 'obj': ('#595959', '#FFFFFF'), 'neu': ('#7F7F7F', '#EDEDED')}
+TXT = {'src': '#FFFFFF', 'tgt': '#FFFFFF', 'shr': '#FFFFFF', 'obj': '#262626', 'neu': '#262626'}
+ITEM = {'src': '#082A54', 'tgt': '#AE282C', 'shr': '#1F6F6F'}
+DARK = {'src': '#082A54', 'tgt': '#AE282C', 'shr': '#1F6F6F', 'obj': '#595959', 'neu': '#595959'}
 INK = "#262626"             # text
 PANEL = "#B8B8B8"           # panel borders
 NOTE = "#595959"
@@ -81,7 +79,7 @@ class Diagram:
         style = (f"rounded={1 if rounded else 0};arcSize=8;whiteSpace=wrap;html=1;fontFamily={FONT};fontSize={fs};"
                  f"strokeColor={stroke or st};fillColor={fill or fl};strokeWidth={sw};align={align};"
                  f"spacingLeft={4 if align == 'left' else 2};spacingRight=2;"
-                 f"fontStyle={1 if bold else 0};fontColor={fc or INK};dashed={1 if dashed else 0};{extra}")
+                 f"fontStyle={1 if bold else 0};fontColor={fc or (INK if fill else TXT[kind])};dashed={1 if dashed else 0};{extra}")
         return self._vertex(cx, cy, w, h, text, style)
 
     def frame(self, x0, y0, x1, y1, color=PANEL, dashed=False, sw=1.0):
@@ -104,7 +102,7 @@ class Diagram:
 
     def circle(self, cx, cy, text, kind="shr", d=1.5, fs=FS):
         st, fl = C[kind]
-        style = (f"ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fontFamily={FONT};fontSize={fs};fontColor={INK};"
+        style = (f"ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;fontFamily={FONT};fontSize={fs};fontColor={TXT[kind]};"
                  f"strokeColor={st};fillColor={fl};strokeWidth=1.2;")
         return self._vertex(cx, cy, d, d, text, style)
 

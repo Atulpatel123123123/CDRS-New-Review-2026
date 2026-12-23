@@ -32,14 +32,14 @@ BLUES = ListedColormap(["#FFFFFF", "#CDE1EC", "#8EC1DA", "#3594CC", "#2066A8"])
 
 BRANCHES = [  # branch, label, colour (hues of Figs. 8 and 9)
     ("classical", "Classical transfer", "#B8B8B8"),
-    ("deep", "Deep mechanisms", "#1A80BB"),
-    ("scenario", "Scenario-driven", "#EA801C"),
-    ("llm", "Pre-trained, language models", "#298C8C"),
-    ("trust", "Trustworthy CDR", "#7E4794"),
+    ("deep", "Deep mechanisms", "#082A54"),
+    ("scenario", "Scenario-driven", "#AE282C"),
+    ("llm", "Pre-trained, language models", "#1F6F6F"),
+    ("trust", "Trustworthy CDR", "#F0C571"),
 ]
 SCEN = [("cold_start", "Cold start"), ("multi_domain", "Multi-domain or\nmulti-target"), ("sequential", "Sequential"),
         ("dual_target", "Dual-target"), ("non_overlap", "Non-overlapping"), ("ctr", "CTR prediction")]
-ERAS = [("2007\u20132019", 2007, 2019, "#8CC5E3"), ("2020\u20132022", 2020, 2022, "#3594CC"), ("2023\u20132026", 2023, 2026, "#2066A8")]
+ERAS = [("2007\u20132019", 2007, 2019, "#8CC5E3"), ("2020\u20132022", 2020, 2022, "#2066A8"), ("2023\u20132026", 2023, 2026, "#082A54")]
 FS = 7.1            # smallest text, in points at the printed size
 
 
@@ -69,7 +69,7 @@ def fig04() -> None:
     ven = Counter(r["venue_short"] for r in rows)
     ven.pop("Other", None)
     top = ven.most_common(10)[::-1]
-    ax.barh([k for k, _ in top], [v for _, v in top], color="#1A80BB", height=0.66)
+    ax.barh([k for k, _ in top], [v for _, v in top], color="#082A54", height=0.66)
     for i, (_, v) in enumerate(top):
         ax.text(v + 0.5, i, str(v), va="center", fontsize=FS)
     ax.set_xlabel("Reviewed studies")
@@ -110,7 +110,9 @@ def fig17() -> None:
     fig, (a1, a2) = plt.subplots(1, 2, figsize=(7.5, 2.55), gridspec_kw={"width_ratios": [1.12, 1], "wspace": 0.8})
     top = M.max()
     steps = [0, 1, round(top * 0.15), round(top * 0.35), round(top * 0.6), top + 1]
-    a1.imshow(M, cmap=BLUES, norm=BoundaryNorm(steps, BLUES.N), aspect="auto", interpolation="nearest")
+    a1.pcolormesh(np.arange(len(ms) + 1) - 0.5, np.arange(len(ds) + 1) - 0.5, M, cmap=BLUES, norm=BoundaryNorm(steps, BLUES.N),
+                  edgecolors="white", linewidth=0.5)
+    a1.invert_yaxis()
     a1.set_xticks(range(len(ms)))
     a1.set_xticklabels([short.get(m, m) for m in ms], rotation=35, ha="right", rotation_mode="anchor", fontsize=FS)
     a1.tick_params(length=0)
@@ -128,9 +130,9 @@ def fig17() -> None:
     names = {"Single-domain model": "Single-domain model named", "Shared users only": "Shared users only kept"}
     transfer = {names.get(k, k): v for k, v in A["transfer"].items()}
     pr = sorted({**A["protocol"], **transfer}.items(), key=lambda kv: kv[1])
-    a2.barh([k for k, _ in pr], [100 * v / n for _, v in pr], color=["#EA801C" if k in transfer else "#1A80BB" for k, _ in pr], height=0.7)
-    a2.legend(handles=[plt.Rectangle((0, 0), 1, 1, color="#EA801C", label="specific to transfer"),
-                       plt.Rectangle((0, 0), 1, 1, color="#1A80BB", label="general")],
+    a2.barh([k for k, _ in pr], [100 * v / n for _, v in pr], color=["#AE282C" if k in transfer else "#082A54" for k, _ in pr], height=0.7)
+    a2.legend(handles=[plt.Rectangle((0, 0), 1, 1, color="#AE282C", label="specific to transfer"),
+                       plt.Rectangle((0, 0), 1, 1, color="#082A54", label="general")],
               fontsize=FS, frameon=False, loc="lower right", handlelength=1.0, handleheight=0.8, borderaxespad=0.1)
     for i, (_, v) in enumerate(pr):
         a2.text(100 * v / n + 1, i, f"{100 * v / n:.0f}%", va="center", fontsize=FS)

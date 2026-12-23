@@ -31,12 +31,13 @@ ITEMS = {  # cite key: label
     "ctl_kdd": "CCTL", "llm4cdsr": "LLM4CDSR", "llmcdsr": "LLMCDSR", "fair_nonoverlap": "VUG",
     "gencdr": "GenCDR", "weaverec": "WeaveRec", "fair_pathology": "CDFA",
 }
-LANES = [("classical", "Classical\ntransfer", "#707070"), ("deep", "Deep transfer\nmechanisms", "#1A80BB"),
-         ("scenario", "Scenario-driven\narchitectures", "#EA801C"), ("llm", "Pre-trained and\nlanguage models", "#298C8C"),
-         ("trust", "Trustworthy\nCDR", "#7E4794")]
+LANES = [("classical", "Classical\ntransfer", "#707070"), ("deep", "Deep transfer\nmechanisms", "#082A54"),
+         ("scenario", "Scenario-driven\narchitectures", "#AE282C"), ("llm", "Pre-trained and\nlanguage models", "#1F6F6F"),
+         ("trust", "Trustworthy\nCDR", "#F1A226")]
 # colours: palettes published at simplifiedsciencepublishing.com; names are set in the dark step
-DARK = {"classical": "#595959", "deep": "#2066A8", "scenario": "#9D2C00", "llm": "#1F6F6F", "trust": "#7E4794"}
-INK, NOTE, LINE, LIMIT = "#262626", "#595959", "#B8B8B8", "#7E4794"
+DARK = {"classical": "#595959", "deep": "#082A54", "scenario": "#AE282C", "llm": "#1F6F6F", "trust": "#9D2C00"}
+FILL = {"classical": "#707070", "deep": "#082A54", "scenario": "#AE282C", "llm": "#1F6F6F", "trust": "#F0C571"}
+INK, NOTE, LINE, LIMIT = "#262626", "#595959", "#B8B8B8", "#595959"
 FS = 7.1                                    # points, printed at this size
 LEFT, EARLY, LATE, BREAK = 2.15, 0.505, 1.25, 2018.5   # cm: name column, width of a year before / after 2018
 DY, GAP = 0.36, 0.09                        # cm: row distance, gap between branches
@@ -99,8 +100,8 @@ for n, (lane, name, col) in enumerate(LANES):
 for lane, i, cx, label in placed:
     y0, h = base[lane]
     yy = y0 + h - (h - (nrows[lane] - 1) * DY) / 2 - i * DY
-    ax.text(cx, yy, label, ha="center", va="center", fontsize=FS, color=INK, zorder=3,
-            bbox=dict(boxstyle="round,pad=0.2,rounding_size=0.15", fc="white", ec={k: c for k, _, c in LANES}[lane], lw=0.7))
+    ax.text(cx, yy, label, ha="center", va="center", fontsize=FS, color=INK if lane == "trust" else "white", zorder=3,
+            bbox=dict(boxstyle="round,pad=0.2,rounding_size=0.15", fc=FILL[lane], ec=FILL[lane], lw=0.7))
 
 # years
 ax.plot([LEFT, XMAX], [0, 0], color=NOTE, lw=0.7, zorder=2)
@@ -114,9 +115,9 @@ PHASES = [(2007.5, 2014.5, "Factorisation", "tied factors, codebooks, tags"),
           (2018.5, 2022.0, "Alignment, disentanglement", "graphs, adversarial and\ncontrastive objectives"),
           (2022.0, 2026.5, "Pre-training and language models", "item text, prompts, language models;\nindustry and trust")]
 for a, b, name, sub in PHASES:
-    ax.add_patch(Rectangle((x(a) + 0.03, 0.5), x(b) - x(a) - 0.06, HEAD - 0.53, facecolor="#D4D4D4", edgecolor="none"))
-    ax.text((x(a) + x(b)) / 2, HEAD - 0.1, name, ha="center", va="top", fontsize=FS, fontweight="bold", color=INK)
-    ax.text((x(a) + x(b)) / 2, HEAD - 0.46, sub, ha="center", va="top", fontsize=FS, color=NOTE, linespacing=1.05)
+    ax.add_patch(Rectangle((x(a) + 0.03, 0.5), x(b) - x(a) - 0.06, HEAD - 0.53, facecolor="#082A54", edgecolor="none"))
+    ax.text((x(a) + x(b)) / 2, HEAD - 0.1, name, ha="center", va="top", fontsize=FS, fontweight="bold", color="white")
+    ax.text((x(a) + x(b)) / 2, HEAD - 0.46, sub, ha="center", va="top", fontsize=FS, color="white", linespacing=1.05)
 for yr, text in [(2014.5, "linear,\nall-or-nothing"), (2018.5, "needs overlap,\nno control"), (2022.0, "tied to item\nidentifiers")]:
     ax.plot([x(yr), x(yr)], [bottom, 0.5], color=LINE, lw=0.7, ls=(0, (3, 2)), zorder=1)
     ax.add_patch(FancyArrowPatch((x(yr) - 0.75, bottom - 0.17), (x(yr) + 0.75, bottom - 0.17), arrowstyle="-|>",

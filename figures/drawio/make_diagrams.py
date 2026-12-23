@@ -17,6 +17,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import dio  # noqa: E402
 from dio import DARK, INK, NOTE, Diagram  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -26,9 +27,21 @@ NUM = {m.group(1): m.group(2).replace("{,}", ",").replace("\\%", "%")
 AUX = (ROOT / "main.aux").read_text(encoding="utf-8", errors="ignore") if (ROOT / "main.aux").exists() else ""
 
 
+def gold_loss(fig):
+    """Draw the loss boxes and their arrows in gold and the neutral boxes on white."""
+    def wrapped():
+        old = dict(dio.C)
+        dio.C.update(obj=("#F1A226", "#F0C571"), neu=(old["neu"][0], "#FFFFFF"))
+        try:
+            return fig()
+        finally:
+            dio.C.update(old)
+    return wrapped
+
+
 def sec(label: str) -> str:
     m = re.search(r"\\newlabel\{" + re.escape(label) + r"\}\{\{([^}]*)\}", AUX)
-    return "§" + (m.group(1) if m else "?")
+    return "Section " + (m.group(1) if m else "?")
 
 
 def b(s):
@@ -47,8 +60,8 @@ def it(s, sup="", sub=""):
 # ====================================================================== Fig. 1
 def fig01():
     d = Diagram("Fig. 1 motivation")
-    S = d.frame(-2.25, -1.5, 2.25, 1.5, color="#3594CC")
-    T = d.frame(7.35, -1.5, 11.85, 1.5, color="#F0B077")
+    S = d.frame(-2.25, -1.5, 2.25, 1.5, color="#082A54")
+    T = d.frame(7.35, -1.5, 11.85, 1.5, color="#AE282C")
     d.title(0, 1.75, "Source domain (films): rich history", color=DARK["src"])
     d.title(9.6, 1.75, "Target domain (books): little or no history", color=DARK["tgt"])
     us = d.user(-1.5, 0)
@@ -77,7 +90,7 @@ def fig02():
     W, H, P = 3.7, 0.8, 1.17
 
     def s(x, r, lab, txt, kind, rq=""):
-        return d.box(x, -r * P, f"{sec(lab)} {txt[0]}<br>{txt[1]}{(' ' + b(rq)) if rq else ''}", kind, w=W, h=H, dashed=False)
+        return d.box(x, -r * P, f"{sec(lab)[8:]}. {txt[0]}<br>{txt[1]}{(' ' + b(rq)) if rq else ''}", kind, w=W, h=H, dashed=False)
 
     X4, X3 = (-6.0, -2.0, 2.0, 6.0), (-4.0, 0, 4.0)
     G = []
@@ -112,11 +125,11 @@ def fig03():
     n = NUM
     XE = 8.6
 
-    def pb(y, txt, kind="neu", fill=None):
-        return d.box(0, y, txt, kind, w=7.4, align="left", fill=fill)
+    def pb(y, txt, fill="#FFFFFF", fc=None):          # records kept: navy border
+        return d.box(0, y, txt, w=7.4, align="left", fill=fill, stroke="#082A54", fc=fc)
 
-    def pe(y, txt):
-        return d.box(XE, y, txt, "neu", w=8.0, align="left", fill="#FFFFFF")
+    def pe(y, txt, stroke="#AE282C"):                 # records removed: red border
+        return d.box(XE, y, txt, w=8.0, align="left", fill="#FFFFFF", stroke=stroke)
 
     idb = pb(0, f"{b('Records identified from databases')} (<i>n</i> = {n['nIdentified']})<br>OpenAlex (<i>n</i> = {n['nOpenAlex']}), "
                 f"Semantic Scholar (<i>n</i> = {n['nSemanticScholar']}),<br>arXiv (<i>n</i> = {n['nArxiv']}), Crossref (<i>n</i> = {n['nCrossref']})")
@@ -130,14 +143,14 @@ def fig03():
                    f"<br>2023 or earlier with fewer than 5 citations (<i>n</i> = {n['nExclLowCite']})")
     inc = pb(-4.08, f"{b('Eligible records')}<br>(<i>n</i> = {n['nEligible']})")
     nse = pe(-4.08, f"{b('Not selected for the review')} (<i>n</i> = {n['nNotReviewed']})<br>Without a DOI (<i>n</i> = {n['nNoDoi']}); "
-                    f"by the criteria of {sec('sec:method-select')} (<i>n</i> = {n['nNotSelected']})")
+                    f"criteria of {sec('sec:method-select')} (<i>n</i> = {n['nNotSelected']})")
     tot = pb(-5.5, f"{b('Studies included in the review')} (<i>n</i> = {n['nReviewed']})<br>from databases (<i>n</i> = {n['nReviewedDB']}), "
-                   f"from citation searching (<i>n</i> = {n['nSnowball']})<br>Full-text audit of the open-access subset (<i>n</i> = {n['nAudited']})", "shr")
-    snow = pe(-5.5, f"{b('Studies from citation searching')}<br>(<i>n</i> = {n['nSnowball']})")
+                   f"from citation searching (<i>n</i> = {n['nSnowball']})<br>Full-text audit of the open-access subset (<i>n</i> = {n['nAudited']})", "#082A54", "#FFFFFF")
+    snow = pe(-5.5, f"{b('Studies from citation searching')}<br>(<i>n</i> = {n['nSnowball']})", "#1F6F6F")
     for a, c in ((idb, dup), (idb, scr), (scr, sex), (scr, eli), (eli, eex), (eli, inc), (inc, nse), (inc, tot), (snow, tot)):
         d.edge(a, c)
     for y, h, lab in ((0.17, 1.74, "Identification"), (-2.64, 3.7, "Screening"), (-5.5, 1.48, "Included")):
-        d.box(-4.25, y, lab, "shr", w=0.55, h=h, fs=9.9, bold=True, extra="horizontal=0;", fixed=True)
+        d.box(-4.25, y, lab, fill="#082A54", stroke="#082A54", fc="#FFFFFF", w=0.55, h=h, fs=9.9, bold=True, extra="horizontal=0;", fixed=True)
     return d
 
 
@@ -227,8 +240,8 @@ def fig06():
     d.text(1.1, -3.08, "pooled traffic of all scenarios")
     d.title(1.1, -3.52, "(d) Multi-domain / multi-scenario")
     # (e)
-    s = d.box(4.6, -2.23, "", "src", w=1.25, h=1.2)
-    t = d.box(6.8, -2.23, "", "tgt", w=1.25, h=1.2)
+    s = d.box(4.6, -2.23, "", "src", w=1.25, h=1.2, fill="#FFFFFF")
+    t = d.box(6.8, -2.23, "", "tgt", w=1.25, h=1.2, fill="#FFFFFF")
     u = d.user(4.3, -2.23)
     for y in (-1.93, -2.53):
         d.edge(u, d.item(4.9, y, "src"), "src", arrow=False)
@@ -288,21 +301,21 @@ def fig08():
     BW, LW, RP, GAP = 3.45, 6.12, 0.47, 0.14       # branch width, leaf width, row pitch, group gap
     c = lambda k: f"({n['nFam' + k]})"  # noqa: E731
     groups = [
-        ("neu", f"{b('Classical transfer')} {sec('sec:classical')} {c('Classical')}<br>mechanism-driven",
+        ("neu", f"{b('Classical transfer')} {c('Classical')}<br>{sec('sec:classical')}: mechanism-driven",
          [f"Early work and empirical studies {c('Early')}", f"Shared latent factors {c('Latent')}", f"Cluster-level (codebook) transfer {c('Cluster')}",
           f"Side information as a bridge {c('Side')}", f"Selective and active transfer {c('Selective')}"]),
-        ("src", f"{b('Deep transfer')}<br>{b('mechanisms')} {sec('sec:deep')} {c('Deep')}<br>mechanism-driven",
+        ("src", f"{b('Deep transfer')}<br>{b('mechanisms')} {c('Deep')}<br>{sec('sec:deep')}: mechanism-driven",
          [f"M1 Embedding mapping and bridge functions {c('Mapping')}", f"M2 Shared and cross-connected networks {c('SharedDeep')}",
           f"M3 Graph-based transfer {c('Graph')}", f"M4 Adversarial and distribution alignment {c('Adversarial')}",
           f"M5 Disentanglement and contrastive learning {c('Disentangled')}", f"M6 Generative transfer {c('Generative')}",
           f"M7 Causal inference and transfer control {c('Causal')}"]),
-        ("tgt", f"{b('Scenario-driven')}<br>{b('architectures')} {sec('sec:scenarios')} {c('Scenario')}<br>specific settings",
+        ("tgt", f"{b('Scenario-driven')}<br>{b('architectures')} {c('Scenario')}<br>{sec('sec:scenarios')}: specific settings",
          [f"Cross-domain sequential recommendation {c('Sequential')}", f"Multi-domain and multi-scenario ranking {c('Multi')}",
           f"Cross-market recommendation {c('Market')}"]),
-        ("shr", f"{b('Pre-trained and language')}<br>{b('models')} {sec('sec:llm')} {c('Llm')}<br>new knowledge source",
+        ("shr", f"{b('Pre-trained and language')}<br>{b('models')} {c('Llm')}<br>{sec('sec:llm')}: knowledge source",
          [f"R1 Transferable item representations {c('Rone')}", f"R2 Pre-train, prompt and adapt {c('Rtwo')}",
           f"R3 Encoder or knowledge source {c('Rthree')}", f"R4 Recommender, generator or agent {c('Rfour')}"]),
-        ("obj", f"{b('Trustworthy CDR')} {sec('sec:trust')} {c('Trust')}<br>new constraints",
+        ("obj", f"{b('Trustworthy CDR')} {c('Trust')}<br>{sec('sec:trust')}: new constraints",
          [f"Restricted sharing and differential privacy {c('Dp')}", f"Federated recommendation {c('Federated')}",
           f"Security and fairness {c('Security')}"]),
     ]
@@ -311,16 +324,17 @@ def fig08():
     XL = 0.75 + BW + 0.45                           # left edge of the leaf frame
     root_x = 0.0
     for kind, label, items in groups:
+        gold = {"fill": "#F0C571", "stroke": "#F0C571"} if kind == "obj" else {}      # branch colour of Fig. 4
         rows = (len(items) + 1) // 2
         h = max(rows * RP + 0.12, 1.16 if label.count("<br>") == 2 else 0.95)
         cy = y - h / 2
         fr = d.frame(XL, cy - h / 2, XL + 2 * LW + 0.3, cy + h / 2)
-        br = d.box(XB, cy, label, kind, w=BW, h=h, dashed=False, fixed=True)
+        br = d.box(XB, cy, label, kind, w=BW, h=h, dashed=False, fixed=True, **gold)
         d.edge(br, fr, "neu", arrow=False, exit="E", entry="W")
         for i, txt in enumerate(items):
             r, c = i % rows, i // rows
             d.box(XL + 0.1 + LW / 2 + c * (LW + 0.1), cy + (rows - 1) * RP / 2 - r * RP, txt, kind, w=LW, h=0.4,
-                  fs=9.9, align="left", dashed=False, fixed=True)
+                  fs=9.9, align="left", dashed=False, fixed=True, **gold)
         mids.append((br, cy))
         y -= h + GAP
     total = -y - GAP
@@ -336,8 +350,7 @@ def fig10():
     d = Diagram("Fig. 10 classical transfer styles")
 
     def mat(x, y, t, kind, w=0.9, h=0.9, fs=10):
-        return d.box(x, y, t, kind, w=w, h=h, fs=fs, rounded=False, dashed=False,
-                     fill={"src": "#CDE1EC", "tgt": "#F6D6C2", "shr": "#9FC8C8"}[kind])
+        return d.box(x, y, t, kind, w=w, h=h, fs=fs, rounded=False, dashed=False)
 
     # (a)
     mat(0, 1.0, v("R", "S"), "src"); mat(0, -1.0, v("R", "T"), "tgt")
@@ -375,6 +388,7 @@ def fig10():
 
 
 # ====================================================================== Fig. 11
+@gold_loss
 def fig11():
     d = Diagram("Fig. 11 embedding mapping")
     fs = d.box(0, 0, "Source encoder<br>(pre-trained)", "src", w=2.1)
@@ -439,6 +453,7 @@ def fig12():
 
 
 # ====================================================================== Fig. 13
+@gold_loss
 def fig13():
     d = Diagram("Fig. 13 alignment")
     fs = d.box(0, 0, it("f", "S", "θ"), "src", w=1.5); ft = d.box(2.4, 0, it("f", "T", "θ"), "tgt", w=1.5)
@@ -474,6 +489,7 @@ def fig13():
 
 
 # ====================================================================== Fig. 14
+@gold_loss
 def fig14():
     d = Diagram("Fig. 14 sequential and star")
     for x in (-0.45, 0, 0.45):
@@ -554,7 +570,7 @@ def fig16():
     d.title(0, -1.8, "(a) User-level federation")
     o = 8.8
     srv = d.box(o, 2.15, "coordinator (or peer-to-peer)", "neu", w=2.9)
-    d.frame(o - 3.55, -0.9, o - 0.65, 1.1, color="#3594CC"); d.frame(o + 0.65, -0.9, o + 3.55, 1.1, color="#F0B077")
+    d.frame(o - 3.55, -0.9, o - 0.65, 1.1, color="#082A54"); d.frame(o + 0.65, -0.9, o + 3.55, 1.1, color="#AE282C")
     d.text(o - 3.45, 0.82, "organisation A", anchor="W", color=DARK["src"])
     d.text(o + 3.45, 0.82, "organisation B", anchor="E", color=DARK["tgt"])
     d.box(o - 2.8, 0.25, f"specific<br>{v('z', 'A')}", "src", w=1.15)
