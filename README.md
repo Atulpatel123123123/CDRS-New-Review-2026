@@ -30,8 +30,6 @@ python figures/make_figures.py     # Figs. 4 and 17
 - `corpus/review_set.py` and `corpus/export_numbers.py` also read the citations in the manuscript source, which is not part of this repository. Their outputs (`corpus/review_studies.csv`, `generated/`) are included.
 - The full texts used by the audit are not redistributed; `corpus/fulltext_audit.py` retrieves them from arXiv.
 
-## Sources and use of AI tools
+## Sources
 
 Bibliographic metadata and abstracts come from OpenAlex, Semantic Scholar, arXiv and Crossref and remain subject to the terms of these services and of the publishers.
-
-The scripts were written with Claude (Anthropic) as an assistant, which also labelled the passages of the full-text audit; the article describes this use.
